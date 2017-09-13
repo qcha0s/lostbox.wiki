@@ -123,6 +123,7 @@
 - figuring out how to specifically merge blueprint conflict in git
 ### Whats in my way
 - nothing
+---
 
 ### Isaac
 #### What did you get done
@@ -137,6 +138,7 @@
 #### Whats in my way
 - nothing
 --- 
+
 ### Omar
 #### What did you get done
 - met with ui group
@@ -145,6 +147,7 @@
 - messing around in github
 #### Whats in my way
 - finding out how github works
+---
 
 ### Josh
 #### What did you get done
@@ -182,6 +185,7 @@
 - deciding the look and what to add
 #### whats in my way
 - nothing
+---
 
 ### Tony
 #### What did you get done
@@ -223,6 +227,7 @@
 - talk to other groups
 #### Whats in my way
 - nothing
+---
 
 ## **Artists** 
 
