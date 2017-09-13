@@ -8,7 +8,7 @@ An Unreal engine top down dungeon crawler made in one month.
 - Patty  - Controls & AI 
 - Ted    - Audio 
 - Tin    - Networking 
-- 
+- Emilie - Story
 
 
 
