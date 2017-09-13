@@ -1,7 +1,6 @@
 ## Wed Sept 13 2017
 
-### Tin Lun 
-> note taker
+### Tin Lun > note taker
 #### What did you get done
 - i got lobby partially working
 #### What do you want to get done
