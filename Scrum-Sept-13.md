@@ -1,0 +1,243 @@
+
+
+Tin Lun
+- What did you get done
+i got lobby partially working
+-what do you want to get done
+ensure lobby works
+-whats in my way
+figuring out how unreal networking works
+
+
+Jeff
+- What did you get done
+level generation
+-what do you want to get done
+do the things i assigned myself
+-whats in my way
+figure out what i am going to do
+
+nevada
+-What did you get done
+went through audio documention and ui
+-what do you want to get done
+ui starting page
+-whats in my way
+have not talked to my team yet
+
+kevin
+-What did you get done
+made project
+setup repository, branch for every team
+filled out some gdd
+
+-what do you want to get done
+track down leads
+talk to people and get decisions
+-whats in my way
+not much
+
+carlo
+-What did you get done
+discuss game mechanics with team
+-what do you want to get done
+work on spawning
+-whats in my way
+nothing
+
+hinawi
+-What did you get done
+looked at documentation on game input
+-what do you want to get done
+get something started by tonight
+-whats in my way
+nothing
+
+Ted
+-What did you get done
+talked about what sounds we need
+-what do you want to get done
+gathering resources and find out how to add events/techniques
+-whats in my way
+what we will need for progress of the game
+
+dennmark
+-What did you get done
+nothing
+-what do you want to get done
+know more about networking
+-whats in my way
+no clue in networking and sick
+
+roebuck
+-What did you get done
+read a bunch of blogs and a stuff of procedural generation
+-what do you want to get done
+get an algorithm working with vraj
+-whats in my way
+nothing
+
+vraj
+-What did you get done
+watched tutorials for maze
+-what do you want to get done
+working on algorithm
+-whats in my way
+nothing
+
+brent
+-What did you get done
+got together with design team and discussed design direction
+-what do you want to get done
+traps
+-whats in my way
+understanding github
+
+nedantis
+-What did you get done
+talked to jeff about controls for characters
+-what do you want to get done
+talk to patty about what everybody is going to be doing
+-whats in my way
+nothing
+
+jason
+-What did you get done
+figured out we're all in teams
+what my role is
+studying backup on git
+-what do you want to get done
+figuring out how to specifically merge blueprint conflict in git
+-whats in my way
+nothing
+
+isaac
+-What did you get done
+looking at what we will be doing in the future for team
+think of menus in ui
+how to delegate tasks
+studying on git
+update software
+-what do you want to get done
+delegate tasks
+discuss with team decide on team lead
+-whats in my way
+nothing
+
+omar
+-What did you get done
+met with ui group
+talked about menu and how it branches off to different menus
+-what do you want to get done
+messing around in github
+-whats in my way
+finding out how github works
+
+josh
+-What did you get done
+talked about controls
+-what do you want to get done
+find tasks for us to do
+-whats in my way
+nothing
+
+mauz
+-What did you get done
+got together with group
+decide tasks
+-what do you want to get done
+talk to tin
+-whats in my way
+nothing
+
+tom
+-What did you get done
+looked at documentation
+made a server
+-what do you want to get done
+serverlist
+-whats in my way
+nothing
+
+jp
+-What did you get done
+got with ui group for what to include
+-what do you want to get done
+deciding the look and what to add
+-whats in my way
+nothing
+
+Tony
+-What did you get done
+nothing
+-what do you want to get done
+try to catch up
+-whats in my way
+nothing
+
+Patty
+-What did you get done
+create discord server for our team
+create player controller in c++
+basic behaviours
+-what do you want to get done
+meet and discuss
+core behaviours then delegate
+-whats in my way
+nothing
+
+tristin
+-What did you get done
+made sure team lead is up to speed
+read up on audio
+check with 1 member of each team
+-what do you want to get done
+finding what sounds to make
+find a sound program
+-whats in my way
+nothing
+
+emilie
+-What did you get done
+got up to speed
+-what do you want to get done
+talk to other groups
+-whats in my way
+nothing
+
+mark
+-What did you get done
+design pickups
+-what do you want to get done
+design pickups
+-whats in my way
+nothing
+
+katie
+-What did you get done
+made 8 characters in t poses
+-what do you want to get done
+find out how to animate them
+make zombies
+get 3ds max on computer
+-whats in my way
+
+dylan
+-What did you get done
+figuring out ideas for main menu and traps
+-what do you want to get done
+design main menu
+-whats in my way
+nothing
+
+mark d - not here
+-What did you get done
+environment textures concept
+-what do you want to get done
+
+-whats in my way
+
+
+-What did you get done
+-what do you want to get done
+-whats in my way
