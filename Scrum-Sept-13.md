@@ -1,25 +1,22 @@
 
 
 ### Tin Lun
-
 #### What did you get done
 - i got lobby partially working
-
 #### What do you want to get done
 - ensure lobby works
-
 #### whats in my way
 - figuring out how unreal networking works
-
+---
 
 ### Jeff
-
 #### What did you get done
 - level generation
 #### what do you want to get done
 - do the things i assigned myself
 #### whats in my way
 - figure out what i am going to do
+---
 
 ### Nevada
 #### What did you get done
@@ -28,18 +25,19 @@
 - ui starting page
 #### Whats in my way
 - have not talked to my team yet
+---
 
-kevin
--What did you get done
-made project
-setup repository, branch for every team
-filled out some gdd
-
--what do you want to get done
-track down leads
-talk to people and get decisions
--whats in my way
-not much
+### Kevin
+#### What did you get done
+- made base project 
+- setup repository, branch for every team
+- filled out some gdd
+#### What do you want to get done
+- track down leads
+- talk to people and get decisions
+#### Whats in my way
+- nothing
+--- 
 
 carlo
 -What did you get done
