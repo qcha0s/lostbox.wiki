@@ -1,4 +1,5 @@
 [How to use the command line (DOS)](https://www.computerhope.com/issues/chusedos.htm) 
+
 [Command line Essentials: Git Bash for Windows](https://www.udemy.com/git-bash/)
 
 [Learning Git](http://learngit.com)
