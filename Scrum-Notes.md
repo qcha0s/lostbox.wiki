@@ -308,12 +308,12 @@
 - 
 --- 
 
-### Ben
+### Ben G
 > not here
 #### What did you get done
 - 
 #### What do you want to get done
-- 
+- dragon, mimic, 1 more
 #### Whats in my way
 - 
 --- 
