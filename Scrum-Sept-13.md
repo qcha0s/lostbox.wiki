@@ -1,32 +1,33 @@
 
 
-## Tin Lun
+### Tin Lun
 
 #### What did you get done
 - i got lobby partially working
 
-### What do you want to get done
+#### What do you want to get done
 - ensure lobby works
 
-### whats in my way
+#### whats in my way
 - figuring out how unreal networking works
 
 
-Jeff
-- What did you get done
-level generation
--what do you want to get done
-do the things i assigned myself
--whats in my way
-figure out what i am going to do
+### Jeff
 
-nevada
--What did you get done
-went through audio documention and ui
--what do you want to get done
-ui starting page
--whats in my way
-have not talked to my team yet
+#### What did you get done
+- level generation
+#### what do you want to get done
+- do the things i assigned myself
+#### whats in my way
+- figure out what i am going to do
+
+### Nevada
+#### What did you get done
+- went through audio documention and ui
+#### What do you want to get done
+- ui starting page
+#### Whats in my way
+- have not talked to my team yet
 
 kevin
 -What did you get done
