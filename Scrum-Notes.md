@@ -1,7 +1,7 @@
 ## Wed Sept 13 2017
 
 ### Tin Lun 
-> note taker
+> took minutes 
 #### What did you get done
 - i got lobby partially working
 #### What do you want to get done
@@ -40,51 +40,58 @@
 - nothing
 --- 
 
-carlo
--What did you get done
-discuss game mechanics with team
--what do you want to get done
-work on spawning
--whats in my way
-nothing
+### Carlo
+#### What did you get done
+- discuss game mechanics with team
+#### What do you want to get done
+- work on spawning
+#### Whats in my way
+- nothing
+---
 
-hinawi
--What did you get done
-looked at documentation on game input
--what do you want to get done
-get something started by tonight
--whats in my way
-nothing
+### Hinnawi
+#### What did you get done
+- looked at documentation on game input
+#### what do you want to get done
+- get something started by tonight
+#### whats in my way
+- nothing
+---
 
-Ted
--What did you get done
-talked about what sounds we need
--what do you want to get done
-gathering resources and find out how to add events/techniques
--whats in my way
-what we will need for progress of the game
+### Ted
+#### What did you get done
+- talked about what sounds we need
+#### What do you want to get done
+- gathering resources and find out how to add events/techniques
+#### Whats in my way
+- what we will need for progress of the game
+---
 
-dennmark
--What did you get done
-nothing
--what do you want to get done
-know more about networking
--whats in my way
-no clue in networking and sick
+### Dennmark
+#### What did you get done
+- nothing
+#### What do you want to get done
+- know more about networking
+#### Whats in my way
+- no clue 
+- in networking 
+- sick
+---
 
-roebuck
--What did you get done
-read a bunch of blogs and a stuff of procedural generation
--what do you want to get done
-get an algorithm working with vraj
--whats in my way
-nothing
+### Roebuck
+#### What did you get done
+- read a bunch of blogs and a stuff of procedural generation
+#### what do you want to get done
+- get an algorithm working with vraj
+#### whats in my way
+- nothing
+---
 
-vraj
--What did you get done
-watched tutorials for maze
--what do you want to get done
-working on algorithm
+### Vraj
+#### What did you get done
+- watched tutorials for maze
+#### What do you want to get done
+- working on algorithm for procedural generation
 -whats in my way
 nothing
 
