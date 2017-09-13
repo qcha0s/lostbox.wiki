@@ -9,6 +9,7 @@ An Unreal engine top down dungeon crawler made in one month.
 - Ted    - Audio 
 - Tin    - Networking 
 - Emilie - Story
+- Nevada - HUD / GUI 
 
 
 
