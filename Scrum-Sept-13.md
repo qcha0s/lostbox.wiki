@@ -1,14 +1,14 @@
 
 
-##Tin Lun
+## Tin Lun
 
-###What did you get done
+### What did you get done
 - i got lobby partially working
 
-###What do you want to get done
+### What do you want to get done
 - ensure lobby works
 
-###whats in my way
+### whats in my way
 - figuring out how unreal networking works
 
 
