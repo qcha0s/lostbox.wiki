@@ -1,4 +1,4 @@
-[How to use the command line DOS)](https://www.computerhope.com/issues/chusedos.htm) 
+[How to use the command line (DOS)](https://www.computerhope.com/issues/chusedos.htm) 
 
 [Learning Git](http://learngit.com)
 
