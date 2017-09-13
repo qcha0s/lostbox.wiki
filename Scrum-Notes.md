@@ -236,14 +236,14 @@
 - design pickups
 #### What do you want to get done
 - design pickups
-#### whats in my way
+#### Whats in my way
 - nothing
 ---
 
 ### Katie
 #### What did you get done
 - made 8 characters in t poses
-#### what do you want to get done
+#### What do you want to get done
 - find out how to animate them
 - make zombies
 - get 3ds max on computer
@@ -252,11 +252,11 @@
 --- 
 
 ### Dylan
-####What did you get done
+#### What did you get done
 - figuring out ideas for main menu and traps
-#### what do you want to get done
+#### What do you want to get done
 - design main menu
-#### whats in my way
+#### Whats in my way
 - nothing
 ---
 
