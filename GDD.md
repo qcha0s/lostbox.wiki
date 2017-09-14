@@ -30,34 +30,68 @@ Walking along, singing a so --- Ahh --- you are in a hole and fighting monsters.
 
 # Character
 The Lost Box will feature three playable races: Humans, Zombies and Skeletons. Each race has 4 classes: Warrior, wizard, thief and archer.
-
+(These stats* are a W.I.P and only serve as a baseline if/when we want some individuality between heroes)
 ## Humans
-They just want their licenses man.
+_They just want their licenses man._
 ### Warrior
-He hits things, sometimes himself.
+_He hits things, sometimes himself._
 * Melee moderate damage
-* Area of effect damage (hit all the baddies)
-* Highest health (probably from all those beatings)
-* Moderate speed
-* Higher scale (he is beefy you know)
+* Area of effect damage _(hit all the baddies)_
+* Highest health _(probably from all those beatings)_
+* Low speed
+* Higher scale _(he is beefy you know)_
 ### Wizard
-Once burnt all his hair off.
+_Once burnt all his hair off._
 * Ranged moderate damage
-* Area of effect damage (now burns others)
-* Moderate health (thank trial by flame?)
-* Moderate speed
-* Normal scale (He ate his veggies, not as many as the warrior though)
-
+* Area of effect damage _(now burns others)_
+* Moderate health _(thank trial by flame?)_
+* Normal speed
+* Normal scale _(He ate his veggies, not as many as the warrior though)_
+### Thief
+_Doesn't know how he is in the hero course._
+* Melee highest damage
+* Single target
+* Low health _(fighting is not his thing, killing is)_
+* High Speed
+* Smaller scale _(prefers the term slender)_
+### Archer
+_He once took an arrow to the knee._
+* Ranged high damage
+* Single Target
+* Low health _(Avoids confrontation, unless you are more than 4feet away)_
+* Normal Speed
+* Normal scale.
 
 ## Zombies
+_Loves taking strolls on the beach, spending time with frie -- BRAINZ!_
+### To be Continued
+Player zombies are conceptual at this stage, if/when we get to them here is where we can list subtle differences the may have compared to human and skeleton characters.
+
+## Skeletons
+_Can swap body parts with friends, lost their funny bones_
+### To be Continued
+Player skeletons are conceptual at this stage, if/when we get to them here is where we can list subtle differences the may have compared to human and zombie characters.
 
 # Gameplay
+Basic game play requires you using the four heroes on your team to overcome the trials and reach the exit of the dungeon. Swing swords, shoot arrows, use magic and stab enemies **(weapons of choice?)** to kill and overcome hordes of enemies and bosses. Pick up keys to unlock doors, potions to heal up from mistakes and near death experiences, gold to buy **(PowerUps?)** health potions and even keys. Avoid and overcome traps and obstacles to reach the end of the level and get one step closer to the end of the dungeon and your hero license.
+
+## Controls
+_Press these and stuff should happen_
+### PC controls
+* Left Click - AutoAttack 
 
 # Game World
+
 
 # Game Experience
 
 # Gameplay Mechanics
+## Spawner
+_Enemies come out of it, no questions asked_
+
+## Traps
+
+## Hero specific obstacles
 
 # Enemies
 ## The skeleton
