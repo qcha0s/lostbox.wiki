@@ -2,4 +2,4 @@
 
 ### Hero Lori 
 
-![Rendered Concept](https://files.slack.com/files-pri/T053Q2MUM-F72SXU8CU/hero_-_lori.png)
+![Rendered Concept](https://www.dropbox.com/s/dw2ot87b36en13z/Hero%20-%20Lori.png?dl=0)
