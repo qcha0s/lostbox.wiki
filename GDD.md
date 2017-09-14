@@ -36,7 +36,8 @@ _More detail will likely be needed here_
 # Gameplay Mechanics
 
 # Enemies
-
+## The skeleton
+Skeletons will be a part of the generic monster group, they will come in various classes.
 There will be several generic dungeon monsters: mimics, slimes and dragons. A mimic looks like a treasure chest, but will attack the player if they try to open it. Dragons are considered boss monsters for now.
 _more details required here_
 
