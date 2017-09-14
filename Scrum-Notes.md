@@ -1,3 +1,35 @@
+## Friday Sept 15 2017
+
+## **Developers** 
+
+### Name of Team Member 
+> additional notes (took minuets / is missing)
+#### What did you get done since yesterday? 
+- first thing
+- second thing 
+- third thing
+#### What do you want to get done before tomorrow? 
+- first thing 
+- second thing 
+#### Is there anything standing in your way? 
+- nothing / takeaways 
+---
+
+
+## **Artists** 
+### Name of Team Member 
+> additional notes (took minuets / is missing)
+#### What did you get done since yesterday? 
+- first thing
+- second thing 
+- third thing
+#### What do you want to get done before tomorrow? 
+- first thing 
+- second thing 
+#### Is there anything standing in your way? 
+- nothing / takeaways 
+---
+
 ## Thurs Sept 14 2017
 
 ## **Developers** 
@@ -296,42 +328,6 @@
 #### Is there anything standing in your way? 
 - talk more to ui people
 ---
-
-## Thurs Sept 14 2017
-
-## **Developers** 
-
-### Name of Team Member 
-> additional notes (took minuets / is missing)
-#### What did you get done since yesterday? 
-- first thing
-- second thing 
-- third thing
-#### What do you want to get done before tomorrow? 
-- first thing 
-- second thing 
-#### Is there anything standing in your way? 
-- nothing / takeaways 
----
-
-
-## **Artists** 
-### Name of Team Member 
-> additional notes (took minuets / is missing)
-#### What did you get done since yesterday? 
-- first thing
-- second thing 
-- third thing
-#### What do you want to get done before tomorrow? 
-- first thing 
-- second thing 
-#### Is there anything standing in your way? 
-- nothing / takeaways 
----
-
-
-
-
 ---
 ## Wed Sept 13 2017
 
