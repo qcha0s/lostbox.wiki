@@ -1,3 +1,302 @@
+## Thurs Sept 15 2017
+
+## **Developers** 
+
+### Tin 
+> additional notes
+#### What did you get done since yesterday? 
+- made a lobby that you can join
+#### What do you want to get done before tomorrow? 
+- get it in github 
+- work with some ui people
+#### Is there anything standing in your way? 
+- nothing 
+---
+
+### josh
+> additional notes (took minuets)
+#### What did you get done since yesterday? 
+- got possessing pawns working
+- watching ai videos
+#### What do you want to get done before tomorrow? 
+- mess around with ai see what i can make
+#### Is there anything standing in your way? 
+- nothing 
+---
+
+### maaz
+> additional notes 
+#### What did you get done since yesterday? 
+- research on how lobbys work
+#### What do you want to get done before tomorrow? 
+- making a chat system
+#### Is there anything standing in your way? 
+- nothing 
+---
+
+### Tom
+> additional notes 
+#### What did you get done since yesterday? 
+- made a matchmaking system
+- integrated steam
+#### What do you want to get done before tomorrow? 
+- get the diffretenr screens
+#### Is there anything standing in your way? 
+- nothing 
+---
+
+### vraj
+> additional notes 
+#### What did you get done since yesterday? 
+- goot path making working system
+#### What do you want to get done before tomorrow? 
+- workign on detecting the dead ends
+#### Is there anything standing in your way? 
+- nothing 
+---
+
+### stephen
+> additional notes 
+#### What did you get done since yesterday? 
+- put together some of the algorithms for maps
+#### What do you want to get done before tomorrow? 
+- continue looking at git bash 
+#### Is there anything standing in your way? 
+- nothing 
+---
+
+### denmark
+> additional notes 
+#### What did you get done since yesterday? 
+- multiplayer
+#### What do you want to get done before tomorrow? 
+- have the multiplayer working
+#### Is there anything standing in your way? 
+- nothing 
+---
+
+### omar
+> additional notes 
+#### What did you get done since yesterday? 
+- first part of character creation made
+#### What do you want to get done before tomorrow? 
+- implement more images
+- functionality for hovering over buttons
+#### Is there anything standing in your way? 
+- nothing 
+---
+
+### tony
+> additional notes 
+#### What did you get done since yesterday? 
+- learn github
+- helped with sound
+#### What do you want to get done before tomorrow? 
+- helped with sound
+#### Is there anything standing in your way? 
+- nothing 
+---
+
+### tristen
+> additional notes 
+#### What did you get done since yesterday? 
+- feel of the game abient sound
+#### What do you want to get done before tomorrow? 
+- familiar with more sound systems
+- work on characters
+#### Is there anything standing in your way? 
+- nothing 
+---
+
+### ted
+> additional notes 
+#### What did you get done since yesterday? 
+- figured out voice overs or dialouge
+- flushed out more of the story and asked what people wanted
+#### What do you want to get done before tomorrow? 
+- research more similar game sounds
+- made another strall poll about sound styles
+#### Is there anything standing in your way? 
+- nothing 
+---
+
+### emilie
+> additional notes 
+#### What did you get done since yesterday? 
+- talked to people about the story
+- wrote a paragraph about the story
+- naming characters
+#### What do you want to get done before tomorrow? 
+- talk about color pallet for game art
+- talk to other sections
+- got alex for voice acting
+#### Is there anything standing in your way? 
+- nothing 
+---
+
+### JP
+> additional notes 
+#### What did you get done since yesterday? 
+- created layout for main menu and options
+#### What do you want to get done before tomorrow? 
+- create a manu for button mapping
+- create a server browser
+#### Is there anything standing in your way? 
+- nothing 
+---
+
+### brent
+> additional notes 
+#### What did you get done since yesterday? 
+- upgraded unreal and installed git
+- started traps
+- talked to other about trap disigns
+#### What do you want to get done before tomorrow? 
+- work more on the traps
+- talk to dylan
+#### Is there anything standing in your way? 
+- nothing 
+---
+
+### nidantis
+> additional notes
+#### What did you get done since yesterday? 
+- talk to team lead about what he needs to do
+- look up videos on ai
+#### What do you want to get done before tomorrow? 
+- start slime ai
+#### Is there anything standing in your way? 
+- cant open project
+---
+
+### patty
+> additional notes 
+#### What did you get done since yesterday? 
+- base enemy character
+- base enemy ai controller
+#### What do you want to get done before tomorrow? 
+- fix bug in project (not wirteable)
+- talk to team about inputs
+- more ai
+#### Is there anything standing in your way? 
+- the writeable bug
+---
+
+### mike
+> additional notes 
+#### What did you get done since yesterday? 
+- figure out git hub
+- spoke to jason about controls for character
+#### What do you want to get done before tomorrow? 
+- fix github problem
+#### Is there anything standing in your way? 
+- nothing 
+---
+
+### isaac
+> additional notes 
+#### What did you get done since yesterday? 
+- talking with ui people about what needs to be get done
+- thumbnails for menu
+- talked to artists about what they need for the menu
+- delegated tasks to the memebers
+- currently working on pick-ups
+#### What do you want to get done before tomorrow? 
+- get the mini map working
+#### Is there anything standing in your way? 
+- nothing 
+---
+
+### jason
+> additional notes 
+#### What did you get done since yesterday? 
+- helping out the class
+- worked on GDD
+- worked on diff tool
+#### What do you want to get done before tomorrow? 
+- help class with branches on github
+- work more on GDD
+- help people with anything
+#### Is there anything standing in your way? 
+- nothing 
+---
+
+### jeff
+> additional notes 
+#### What did you get done since yesterday? 
+- the first versions of the rooms
+#### What do you want to get done before tomorrow? 
+- new versions of the rooms
+#### Is there anything standing in your way? 
+- nothing 
+---
+
+### carlo
+> additional notes
+#### What did you get done since yesterday? 
+- finish spawning enemies
+#### What do you want to get done before tomorrow? 
+- finish spawning for players and help with rooms
+#### Is there anything standing in your way? 
+- nothing
+---
+
+### kevin
+> additional notes
+#### What did you get done since yesterday? 
+- talked to people talked about deicions
+- narrowed down the scope on GDD
+#### What do you want to get done before tomorrow? 
+- start merging branches
+#### Is there anything standing in your way? 
+- binary files are hard to merge
+---
+
+### nevada > missing
+
+## **Artists** 
+### mark J
+> additional notes 
+#### What did you get done since yesterday? 
+- came up with sketches for potions skulls and brains
+#### What do you want to get done before tomorrow? 
+- transform into voxels
+#### Is there anything standing in your way? 
+- nothing / takeaways 
+---
+
+### ben G
+> additional notes
+#### What did you get done since yesterday? 
+- started sketching out designs for enemies
+#### What do you want to get done before tomorrow? 
+- finish disigns
+#### Is there anything standing in your way? 
+- not knowing if its top down
+---
+
+### katie 
+> additional notes
+#### What did you get done since yesterday? 
+- working on remaking sprites
+#### What do you want to get done before tomorrow? 
+- make all the characters
+- work on animations
+#### Is there anything standing in your way? 
+- nothing / takeaways 
+---
+
+### dylan
+> additional notes
+#### What did you get done since yesterday? 
+- making main menu
+- talked to people on ui
+#### What do you want to get done before tomorrow? 
+- working on the main menu
+#### Is there anything standing in your way? 
+- talk more to ui people
+---
+
 ## Thurs Sept 14 2017
 
 ## **Developers** 
