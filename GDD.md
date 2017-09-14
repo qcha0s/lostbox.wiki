@@ -28,7 +28,7 @@ It is the day of the final exam and three teams are starting their journey to fi
 Walking along, singing a so --- Ahh --- you are in a hole and fighting monsters. Monsters killed, this was easy (tutorial level). Good thing I had my friends with me (party of four). It was a trap! ahem, test! Time to kill all baddies, make it to the exit of this hellhole. Rinse and repeat and we are outta here. Then we get our licenses to be heroes, provided we open doors that need opening, close chests that aren't chests, drink magic juice to keep healthy, kill anything that looks at us funny and avoid the various traps laid out before us, sounds easy, lets go...
 
 # Character
-The Lost Box will feature three playable races: Humans, Zombies and Skeletons. Each race has 4 classes: Warrior, wizard, thief and archer.
+The Lost Box will feature three playable races: Humans, Zombies and Skeletons. Each race has 4 classes: Warrior, wizard, rogue and archer.
 (These stats* are a W.I.P and only serve as a baseline if/when we want some individuality between heroes)
 ## Humans
 _They just want their licenses man._
@@ -46,7 +46,7 @@ _Once burnt all his hair off._
 * Moderate health _(thank trial by flame?)_
 * Normal speed
 * Normal scale _(He ate his veggies, not as many as the warrior though)_
-### Thief
+### Rogue
 _Doesn't know how he is in the hero course._
 * Melee highest damage
 * Single target
