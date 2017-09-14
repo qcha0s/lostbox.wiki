@@ -78,7 +78,7 @@ Basic game play requires you using the four heroes on your team to overcome the 
 ## Controls
 _Press these and stuff should happen_
 ### PC controls
-* Left Click - AutoAttack 
+* Left Click - AutoAttack ![Controls](https://mail.google.com/mail/u/0/?ui=2&ik=0b036f20a6&view=att&th=15e7ef3df430ab98&attid=0.1&disp=safe&zw)
 
 # Game World
 
