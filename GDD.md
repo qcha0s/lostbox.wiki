@@ -78,12 +78,21 @@ Basic game play requires you using the four heroes on your team to overcome the 
 ## Controls
 _Press these and stuff should happen_
 ### PC controls
-* Left Click - AutoAttack ![Controls](https://mail.google.com/mail/u/0/?ui=2&ik=0b036f20a6&view=att&th=15e7ef3df430ab98&attid=0.1&disp=safe&zw)
+**May add pic for clarity**
+* Left Click - AutoAttack (Timer on click, clear when released)
+* Key-press 'W' - Move up (vertical axis +)
+* Key-press 'S' - Move down (vertical axis -)
+* Key-press 'D' - Move right (Horizontal axis +)
+* Key-press 'A' - Move left (Horizontal axis -)
+* Key-press 'E' - Interact (Open doors/chests/shop etc, **Could just be a boolean that other objects check upon trigger**)
+* Key-press 'Q' - Ability (If we get this far, on press activate, then set timer)
+* Key-press 'Esc' - Open menu **Pause menu?** / Quit
 
 # Game World
-
+Dungeon/Voxels/Magic/Wizards and dragons, more here...
 
 # Game Experience
+Player build up 75% of the time (easy-medium difficulty), 25% of the time, challenging game play.
 
 # Gameplay Mechanics
 ## Spawner
@@ -100,7 +109,6 @@ There will be several generic dungeon monsters: mimics, slimes and dragons. A mi
 _more details required here_
 
 # Multiplayer & Bonus Materials
-
 There will be co-op multiplayer for up to 4 players.
 _competitive PVP mode being considered_
 
