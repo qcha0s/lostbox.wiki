@@ -7,8 +7,9 @@
 ### Git / GitHub 
 
 [Learning Git](http://learngit.com)
-
+[Git source control (Tutorial)](https://wiki.unrealengine.com/Git_source_control_(Tutorial))
 
 ### Unreal Engine Blueprint Related
 
 [Diffing Blueprints](https://www.unrealengine.com/en-US/blog/diffing-blueprints)
+[Git source control (Tutorial)](https://wiki.unrealengine.com/Git_source_control_(Tutorial))
