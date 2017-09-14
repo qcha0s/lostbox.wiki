@@ -1,4 +1,4 @@
-## Thurs Sept 15 2017
+## Thurs Sept 14 2017
 
 ## **Developers** 
 
