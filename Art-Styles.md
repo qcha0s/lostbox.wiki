@@ -2,4 +2,4 @@
 
 ### Hero Lori 
 
-![Rendered Concept](https://www.dropbox.com/s/dw2ot87b36en13z/Hero%20-%20Lori.png?dl=0)
+![Rendered Concept](http://robertfrench.ca/UEProject/HeroLori.png)
