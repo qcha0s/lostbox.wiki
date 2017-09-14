@@ -2,4 +2,4 @@
 
 ### Hero Lori 
 
-![Rendered Concept](https://github.com/unicorn.png)
+![Rendered Concept](https://files.slack.com/files-pri/T053Q2MUM-F72SXU8CU/hero_-_lori.png)
