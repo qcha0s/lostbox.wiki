@@ -19,15 +19,37 @@ The Lost Box will be rated T for Teen ![T for teen](http://simscommunity.info/wp
 ## Logo
 
 # Game Outline
+Pass exam, don't die, kill baddies... not in that order.
 
 ## Story Summary
+- Trial for heroism, pass to get hero license, fail to fall into obscurity and be forgotten -
+W.I.P, expand.
 
 ## Game Flow
+Walking along, singing a so --- Ahh --- you are in a hole and fighting monsters. Monsters killed, this was easy (tutorial level). Good thing I had my friends with me (party of four). It was a trap! ahem, test! Time to kill all baddies, make it to the exit of this hellhole. Rinse and repeat and we are outta here. Then we get our licenses to be heroes, provided we open doors that need opening, close chests that aren't chests, drink magic juice to keep healthy, kill anything that looks at us funny and avoid the various traps laid out before us, sounds easy, lets go...
 
 # Character
-
 The Lost Box will feature three playable races: Humans, Zombies and Skeletons. Each race has 4 classes: Warrior, wizard, thief and archer.
-_More detail will likely be needed here_
+
+## Humans
+They just want their licenses man.
+### Warrior
+He hits things, sometimes himself.
+* Melee moderate damage
+* Area of effect damage (hit all the baddies)
+* Highest health (probably from all those beatings)
+* Moderate speed
+* Higher scale (he is beefy you know)
+### Wizard
+Once burnt all his hair off.
+* Ranged moderate damage
+* Area of effect damage (now burns others)
+* Moderate health (thank trial by flame?)
+* Moderate speed
+* Normal scale (He ate his veggies, not as many as the warrior though)
+
+
+## Zombies
 
 # Gameplay
 
