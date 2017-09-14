@@ -1,6 +1,6 @@
 **Story Group Members**
 - Emilie
-- Tristan
+- Tristin
 - Ted
 
 ## **Story**
