@@ -1,1 +1,11 @@
-The Technical Design Documentation
+# The Technical Design Documentation
+
+## Git and Source control
+Set up source control in your git.
+* Ensure you are in your branch.
+* Right click a blueprint.
+* Go to bottom, click source control.
+* add git (its in beta) as a source control.
+* Double check it is the correct repository.
+
+
