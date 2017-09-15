@@ -3,31 +3,255 @@
 ## **Developers** 
 
 ### Name of Team Member 
-> additional notes (took minuets / is missing)
+tin
 #### What did you get done since yesterday? 
-- first thing
-- second thing 
-- third thing
+- got movement between clients over network
 #### What do you want to get done before tomorrow? 
-- first thing 
-- second thing 
+-  gettingplayer contoller from design to work
 #### Is there anything standing in your way? 
-- nothing / takeaways 
+- nothing
+---
+
+### Name of Team Member 
+maaz
+#### What did you get done since yesterday? 
+- 
+#### What do you want to get done before tomorrow? 
+-  
+#### Is there anything standing in your way? 
+- nothing
+---
+
+### Name of Team Member 
+tom
+#### What did you get done since yesterday? 
+- been trying to fix lag issues
+- testing other ways for lobbys
+#### What do you want to get done before tomorrow? 
+-  trying to fix lag issues in lobby
+#### Is there anything standing in your way? 
+- nothing
+---
+
+### Name of Team Member 
+vraj
+#### What did you get done since yesterday? 
+- updated algorithm to detect dead ends
+#### What do you want to get done before tomorrow? 
+-  spawn assets
+#### Is there anything standing in your way? 
+- nothing
+---
+
+### Name of Team Member 
+stephen
+#### What did you get done since yesterday? 
+- helped a bunch of people
+#### What do you want to get done before tomorrow? 
+-  make sure level is spwaning
+#### Is there anything standing in your way? 
+- vraj
+---
+
+### Name of Team Member 
+denamrk
+#### What did you get done since yesterday? 
+- trying to make players visible in the lobby
+-create servers even if server isn't full
+#### What do you want to get done before tomorrow? 
+-  finish the lobby
+#### Is there anything standing in your way? 
+- nothing
+---
+
+### Name of Team Member 
+mike h
+#### What did you get done since yesterday? 
+- got project to open
+- started watching video
+#### What do you want to get done before tomorrow? 
+- to get more interaction witht he charracter
+#### Is there anything standing in your way? 
+- nothing
+---
+
+### Name of Team Member 
+tristen
+#### What did you get done since yesterday? 
+- got more realistic sounds
+- talked to jason
+- watching tutorials about design
+#### What do you want to get done before tomorrow? 
+-  needs to get wiki page setup for assets
+- needs to cheer up
+#### Is there anything standing in your way? 
+- nothing
+---
+
+### Name of Team Member 
+emilie
+>Blocking artists
+#### What did you get done since yesterday? 
+- updated the gdd with story and characters
+- have the names for heroes
+#### What do you want to get done before tomorrow? 
+-  get rest of the names on gdd
+- mood with color
+#### Is there anything standing in your way? 
+- nothing
+---
+
+### Name of Team Member 
+omar
+#### What did you get done since yesterday? 
+- finished first part of char creation menu
+- added functionality for rrace selection
+- started class selection
+#### What do you want to get done before tomorrow? 
+-  finish class selection
+#### Is there anything standing in your way? 
+- nothing
 ---
 
 
 ## **Artists** 
 ### Name of Team Member 
-> additional notes (took minuets / is missing)
+jp
 #### What did you get done since yesterday? 
-- first thing
-- second thing 
-- third thing
+- created ui find server
 #### What do you want to get done before tomorrow? 
-- first thing 
-- second thing 
+- haveplayer adjust volumes
+- have player customize button mapping
 #### Is there anything standing in your way? 
-- nothing / takeaways 
+- nothing
+---
+
+### Name of Team Member 
+jason
+#### What did you get done since yesterday? 
+- helped a bunch of people
+- research into git
+- worked more on gdd
+- started on mechanics
+#### What do you want to get done before tomorrow? 
+-  get mechanics done
+- merging core aspects into prototyping
+#### Is there anything standing in your way? 
+- getting groups to get shit done
+---
+
+### Name of Team Member 
+mike n
+#### What did you get done since yesterday? 
+- figured out what was causing the project to not open
+- pushed version to branch
+- finished slime ai
+#### What do you want to get done before tomorrow? 
+-  making slime ai stop and go
+- ask artists for animations for slime
+#### Is there anything standing in your way? 
+- nothing
+---
+
+### Name of Team Member 
+patty
+#### What did you get done since yesterday? 
+- craeted damage interface
+- created base player character with functions
+- weapon and projectiles
+- test volume on enemies
+#### What do you want to get done before tomorrow? 
+- interactions
+- talk to team and figure out what they're working on
+#### Is there anything standing in your way? 
+- nothing
+---
+
+### Name of Team Member 
+josh
+#### What did you get done since yesterday? 
+- learned more about git
+- watched a lot of videos on ai
+- helped patty with fixing damage
+#### What do you want to get done before tomorrow? 
+-  start making ai
+#### Is there anything standing in your way? 
+- nothing
+---
+
+### Name of Team Member 
+isaac
+#### What did you get done since yesterday? 
+- fixed problems with git
+#### What do you want to get done before tomorrow? 
+-  talk more with artists about ui
+#### Is there anything standing in your way? 
+- nothing
+---
+
+### Name of Team Member 
+kevin
+#### What did you get done since yesterday? 
+- merged half of the class's work
+- got things form mechanics and controls
+#### What do you want to get done before tomorrow? 
+-  merging the rest of class's work
+- adding more things to gitignore
+#### Is there anything standing in your way? 
+- merge conflicts
+---
+
+### Name of Team Member 
+jefferson
+#### What did you get done since yesterday? 
+- new versions of rooms
+#### What do you want to get done before tomorrow? 
+-  start with sockets in rooms
+#### Is there anything standing in your way? 
+- nothing
+---
+
+### Name of Team Member 
+carlo
+#### What did you get done since yesterday? 
+- added item spawner and chests
+#### What do you want to get done before tomorrow? 
+-  when a player gets close to items, wants them to pop up
+#### Is there anything standing in your way? 
+- physics
+---
+
+## **Artists** 
+### Name of Team Member 
+katie
+#### What did you get done since yesterday? 
+- finsihed all of skeleton models
+#### What do you want to get done before tomorrow? 
+-  making zombie models
+#### Is there anything standing in your way? 
+- nothing
+---
+
+### Name of Team Member 
+ben
+#### What did you get done since yesterday? 
+- finished slime model
+- dragon prototype
+#### What do you want to get done before tomorrow? 
+-  keep refining the dragon model
+- starting mimic
+#### Is there anything standing in your way? 
+- color pallette
+---
+
+### Name of Team Member 
+mark
+#### What did you get done since yesterday? 
+- animations
+#### What do you want to get done before tomorrow? 
+-  static objects
+#### Is there anything standing in your way? 
+- nothing
 ---
 
 ## Thurs Sept 14 2017
