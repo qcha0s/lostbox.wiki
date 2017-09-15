@@ -32,34 +32,50 @@ The Lost Box will feature three playable races: Humans, Zombies and Skeletons. E
 (These stats* are a W.I.P and only serve as a baseline if/when we want some individuality between heroes)
 ## Humans
 _They just want their licenses man._
-### Warrior
-_He hits things, sometimes himself._
+### Warrior - The Good Knight Lori. 
+_Woke up late today._
 * Melee moderate damage
 * Area of effect damage _(hit all the baddies)_
-* Highest health _(probably from all those beatings)_
+* Highest health.
 * Low speed
-* Higher scale _(he is beefy you know)_
-### Wizard
-_Once burnt all his hair off._
+* Higher scale _(she is beefy you know)_
+* Lawful good. 
+* Wears a nightcap and bunny slippers. 
+* Soft pastel colour palette. _(Stands out against dungeon.)_
+* Lazy, but cares. 
+### Wizard - Wiz Kid Lizz
+_Has been studying for this since birth._
 * Ranged moderate damage
-* Area of effect damage _(now burns others)_
+* Area of effect damage _(usually burns other)_
 * Moderate health _(thank trial by flame?)_
 * Normal speed
-* Normal scale _(He ate his veggies, not as many as the warrior though)_
-### Rogue
-_Doesn't know how he is in the hero course._
+* Normal scale _(She ate her veggies, not as many as the warrior though)_
+* True Neutral. 
+* Very nerdy. 
+* Potions and explosions. Semi bright colours. 
+* Awkward butterfly. 
+### Rogue - Gone Rogue Hamu
+_Have a throwing star to the face._
 * Melee highest damage
 * Single target
 * Low health _(fighting is not his thing, killing is)_
 * High Speed
 * Smaller scale _(prefers the term slender)_
+* Chaotic Good. 
+* Nothing but angst.
+* Dark and dreary. Goth. 
+* Secretly doesn’t hate you.
 ### Archer
 _He once took an arrow to the knee._
 * Ranged high damage
 * Single Target
-* Low health _(Avoids confrontation, unless you are more than 4feet away)_
+* Low health _(Avoids physical confrontation, unless you are more than 4feet away)_
 * Normal Speed
 * Normal scale.
+* Lawful Evil.
+* Genuinely hates everyone.
+* Angry cupcake. Greens and leathers. 
+* Hiding under her hood. 
 
 ## Zombies
 _Loves taking strolls on the beach, spending time with frie -- BRAINZ!_
