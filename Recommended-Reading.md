@@ -10,6 +10,8 @@
 
 [Git source control (Tutorial)](https://wiki.unrealengine.com/Git_source_control_(Tutorial))
 
+[Git Cheat Sheet](http://www.cheat-sheets.org/saved-copy/git-cheat-sheet.pdf)
+
 ### Unreal Engine Blueprint Related
 
 [Diffing Blueprints](https://www.unrealengine.com/en-US/blog/diffing-blueprints)
