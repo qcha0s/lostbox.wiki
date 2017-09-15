@@ -15,9 +15,9 @@ tin
 ### Name of Team Member 
 maaz
 #### What did you get done since yesterday? 
-- 
+- chat
 #### What do you want to get done before tomorrow? 
--  
+-  talking to ui about more chat stuff
 #### Is there anything standing in your way? 
 - nothing
 ---
