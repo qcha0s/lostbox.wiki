@@ -65,8 +65,8 @@ _Have a throwing star to the face._
 * Nothing but angst.
 * Dark and dreary. Goth. 
 * Secretly doesn’t hate you.
-### Archer
-_He once took an arrow to the knee._
+### Archer - Arch Rival Cory
+_She’s everyone’s rival._
 * Ranged high damage
 * Single Target
 * Low health _(Avoids physical confrontation, unless you are more than 4feet away)_
@@ -79,12 +79,20 @@ _He once took an arrow to the knee._
 
 ## Zombies
 _Loves taking strolls on the beach, spending time with frie -- BRAINZ!_
-### To be Continued
+* Warrior - Dead-icated Gart.
+* Wizard - Brainfreeze Fred.
+* Rogue - Mindless Mini.
+* Archer - Bullseye Bill.
+
 Player zombies are conceptual at this stage, if/when we get to them here is where we can list subtle differences the may have compared to human and skeleton characters.
 
 ## Skeletons
 _Can swap body parts with friends, lost their funny bones_
-### To be Continued
+* Warrior - Dance Femer Dave
+* Wizard - Bone Appetite Pete
+* Rogue - Funny Bone Suzy
+* Archer - No Body Bill
+
 Player skeletons are conceptual at this stage, if/when we get to them here is where we can list subtle differences the may have compared to human and zombie characters.
 
 # Gameplay
