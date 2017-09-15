@@ -104,10 +104,25 @@ _Press these and stuff should happen_
 * Key-press 'Esc' - Open menu **Pause menu?** / Quit
 
 # Game World
-Dungeon/Voxels/Magic/Wizards and dragons, more here...
+_Maps/Doorways/traps artwork here (just one each for example)_
+The world in which our heroes find themselves is a world of magic and monsters. Being trapped in a dungeon, the ambiance will be that of a dungeon, dark and menacing.
+The way the dungeon will be generated will be procedural, with a number of rooms available:
+* Rooms with more than one entrance/exit (more than 2 doors).
+* Rooms with only one entrance and one exit (2 doors).
+* Dead end rooms where players will have to backtrack (one door).
+Rooms are linked via the doors, doors will require keys found in the dungeon to be opened.
+Lighting in the dungeons will be dark with ambiance light coming from torches on the wall. 
+Light flares will come from flame traps and wizard spells.
 
 # Game Experience
+Players will start the game and be greeted with a main menu screen where they can join a lobby to wait for friends and/or start the game. Upon starting the game players get a little insight into the back story and then are thrown into the action. 
 Player build up 75% of the time (easy-medium difficulty), 25% of the time, challenging game play.
+
+## Movies/Cut-scenes
+Cut-scenes may be used at the following parts in the game to draw in player attention:
+* Start of game.
+* Adventuring school teacher appearing.
+* Boss fight.
 
 # Gameplay Mechanics
 ## Spawner
