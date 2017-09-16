@@ -3,6 +3,18 @@
 ## **Developers** 
 
 ### Name of Team Member 
+Nevada
+#### What did you get done since yesterday? 
+-Mapped out InGame_UI canvas
+-Searched for theme fitting button audio
+#### What do you want to get done before tomorrow? 
+-make sure all team mates are working on something 
+-add functionality to inGame_UI weapon/mana slot
+#### Is there anything standing in your way? 
+- github not working properly, need to reset so it does
+---
+
+### Name of Team Member 
 tin
 #### What did you get done since yesterday? 
 - got movement between clients over network
