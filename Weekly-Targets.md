@@ -20,4 +20,9 @@
 * Player controller basics. (handling input)
 * Maybe pawn swapping.
 ## UI - Nevada:
-* Did not get estimate. Need to find someone else to talk to about this.
+* Character Creation (players choose race and class, host chooses race for co-op & then players choose class)
+*Main Menu set- up w/ placeholders
+*Functionality to settings button 
+*Basic Character creation page
+*InGame UI laid out w/ placeholders 
+*Made sure artist in on same page and working on delegated tasks
