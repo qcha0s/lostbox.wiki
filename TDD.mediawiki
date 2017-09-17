@@ -1,7 +1,7 @@
 # The Technical Design Documentation
 
 ## Git and Source control
-Set up source control in your git.
+Set up source control in your unreal editor.
 * Ensure you are in your branch.
 * Right click a blueprint.
 * Go to bottom, click source control.
