@@ -13,7 +13,10 @@
  
 
 ## Gameplay Sounds 
-
+- player walk 
+- player attack sword 
+- wizard casting spells
+- trap - 
 
 ## Menu Music
 
