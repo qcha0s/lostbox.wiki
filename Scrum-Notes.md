@@ -106,11 +106,11 @@
 ### Ted
 > Missing
 #### What did you get done
-- 
+- Researched and found more sounds, testing audactiy.
 #### What do you want to get done
-- 
+- learn more audio programs to make new sounds.
 #### Whats in my way
-- 
+- learning those new programs. 
 ---
 
 ### Nevada
