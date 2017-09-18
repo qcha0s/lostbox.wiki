@@ -32,13 +32,18 @@
 ---
 
 ### Tom
-> Missing
+> At Industry Event
 #### What did you get done
--
+- fixed lag issues in lobby
+- can connect via Steam over the internet
+- was able to talk with mawz over the game from Aurora - Toronto
+- server names are now custom they show your steam name instead of computer name
 #### what do you want to get done
-- 
+- get new  player controls implemented 
+- add a player join message 
+- show   total players in lobby
 #### whats in my way
-- 
+- Nothing
 ---
 
 ### Vraj
@@ -164,7 +169,7 @@
 ---
 
 ### Patty
-> Missing
+> At Industry Event
 #### What did you get done
 - 
 #### what do you want to get done
@@ -277,8 +282,8 @@
 
 ## **Developers** 
 
-### Name of Team Member 
-Nevada
+### Nevada
+
 #### What did you get done since yesterday? 
 -Mapped out InGame_UI canvas
 -Searched for theme fitting button audio
@@ -289,8 +294,8 @@ Nevada
 - github not working properly, need to reset so it does
 ---
 
-### Name of Team Member 
-tin
+### Tin
+
 #### What did you get done since yesterday? 
 - got movement between clients over network
 #### What do you want to get done before tomorrow? 
@@ -299,8 +304,8 @@ tin
 - nothing
 ---
 
-### Name of Team Member 
-maaz
+### Maaz
+
 > additional notes (took minutes)
 #### What did you get done since yesterday? 
 - chat
@@ -310,8 +315,8 @@ maaz
 - nothing
 ---
 
-### Name of Team Member 
-tom
+### Tom 
+
 #### What did you get done since yesterday? 
 - been trying to fix lag issues
 - testing other ways for lobbys
@@ -321,8 +326,8 @@ tom
 - nothing
 ---
 
-### Name of Team Member 
-vraj
+### Vraj
+
 #### What did you get done since yesterday? 
 - updated algorithm to detect dead ends
 #### What do you want to get done before tomorrow? 
@@ -331,8 +336,8 @@ vraj
 - nothing
 ---
 
-### Name of Team Member 
-stephen
+### Stephen 
+
 #### What did you get done since yesterday? 
 - helped a bunch of people
 #### What do you want to get done before tomorrow? 
@@ -341,8 +346,8 @@ stephen
 - vraj
 ---
 
-### Name of Team Member 
-denamrk
+### Denn Mark 
+
 #### What did you get done since yesterday? 
 - trying to make players visible in the lobby
 -create servers even if server isn't full
@@ -352,8 +357,8 @@ denamrk
 - nothing
 ---
 
-### Name of Team Member 
-mike h
+### Mike H
+
 #### What did you get done since yesterday? 
 - got project to open
 - started watching video
@@ -363,8 +368,8 @@ mike h
 - nothing
 ---
 
-### Name of Team Member 
-tristen
+### Tristen
+
 #### What did you get done since yesterday? 
 - got more realistic sounds
 - talked to jason
@@ -376,8 +381,7 @@ tristen
 - nothing
 ---
 
-### Name of Team Member 
-emilie
+### Emilie
 >Blocking artists
 #### What did you get done since yesterday? 
 - updated the gdd with story and characters
@@ -389,8 +393,8 @@ emilie
 - nothing
 ---
 
-### Name of Team Member 
-omar
+### Omar
+
 #### What did you get done since yesterday? 
 - finished first part of char creation menu
 - added functionality for rrace selection
@@ -402,9 +406,8 @@ omar
 ---
 
 
-## **Artists** 
-### Name of Team Member 
-jp
+### JP
+
 #### What did you get done since yesterday? 
 - created ui find server
 #### What do you want to get done before tomorrow? 
@@ -414,8 +417,8 @@ jp
 - nothing
 ---
 
-### Name of Team Member 
-jason
+### Jason
+
 #### What did you get done since yesterday? 
 - helped a bunch of people
 - research into git
@@ -428,8 +431,8 @@ jason
 - getting groups to get shit done
 ---
 
-### Name of Team Member 
-mike n
+### Mike n
+
 #### What did you get done since yesterday? 
 - figured out what was causing the project to not open
 - pushed version to branch
@@ -441,8 +444,8 @@ mike n
 - nothing
 ---
 
-### Name of Team Member 
-patty
+### Patty
+
 #### What did you get done since yesterday? 
 - craeted damage interface
 - created base player character with functions
@@ -455,8 +458,8 @@ patty
 - nothing
 ---
 
-### Name of Team Member 
-josh
+### Josh
+
 #### What did you get done since yesterday? 
 - learned more about git
 - watched a lot of videos on ai
@@ -467,8 +470,8 @@ josh
 - nothing
 ---
 
-### Name of Team Member 
-isaac
+### Isaac
+
 #### What did you get done since yesterday? 
 - fixed problems with git
 #### What do you want to get done before tomorrow? 
@@ -477,8 +480,8 @@ isaac
 - nothing
 ---
 
-### Name of Team Member 
-kevin
+### Kevin
+
 #### What did you get done since yesterday? 
 - merged half of the class's work
 - got things form mechanics and controls
@@ -489,8 +492,8 @@ kevin
 - merge conflicts
 ---
 
-### Name of Team Member 
-jefferson
+### Jefferson 
+
 #### What did you get done since yesterday? 
 - new versions of rooms
 #### What do you want to get done before tomorrow? 
@@ -499,8 +502,8 @@ jefferson
 - nothing
 ---
 
-### Name of Team Member 
-carlo
+### Carlo 
+
 #### What did you get done since yesterday? 
 - added item spawner and chests
 #### What do you want to get done before tomorrow? 
@@ -510,8 +513,8 @@ carlo
 ---
 
 ## **Artists** 
-### Name of Team Member 
-katie
+### Katie
+
 #### What did you get done since yesterday? 
 - finsihed all of skeleton models
 #### What do you want to get done before tomorrow? 
@@ -520,8 +523,8 @@ katie
 - nothing
 ---
 
-### Name of Team Member 
-ben
+### Ben
+
 #### What did you get done since yesterday? 
 - finished slime model
 - dragon prototype
@@ -532,8 +535,8 @@ ben
 - color pallette
 ---
 
-### Name of Team Member 
-mark
+### Mark
+
 #### What did you get done since yesterday? 
 - animations
 #### What do you want to get done before tomorrow? 
