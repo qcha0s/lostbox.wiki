@@ -156,6 +156,7 @@ Three types of traps in the game:
 * Single use.
 * Not destructible.
 * Avoidable.
+
 Damages all on top of it when activated, short delay.
 Plays activation sound when activated, short timer before damage.
 Darker color once it has fired.
@@ -164,6 +165,7 @@ Darker color once it has fired.
 * Single use.
 * Not destructible.
 * Avoidable.
+
 Fires projectile arrows that pierce all in its line of fire.
 Plays activation sound when activated, medium timer before damage.
 Darker color once it has fired.
@@ -172,6 +174,7 @@ Darker color once it has fired.
 * Can be re-activated.
 * Not destructible.
 * Avoidable.
+
 Burns all on top of it (damage ticks a few times every second)
 No activation sound, flames start immediately.
 Turn on a point light when flames start for ambiance.
@@ -180,6 +183,7 @@ Turn on a point light when flames start for ambiance.
 * Continuous swinging.
 * Not destructible.
 * Avoidable.
+
 Damages all that it hits, passes through and continues to swing.
 No activation sound, continuous.
 Play swinging sound to indicate to player that there are swinging axes nearby (will need attenuation).
@@ -188,6 +192,7 @@ Play swinging sound to indicate to player that there are swinging axes nearby (w
 * Can be re-activated.
 * Not destructible.
 * Avoidable.
+
 Causes a damage over time affliction that will damage players even after they move off of trap.
 Plays activation sound, short timer before damage.
 Turn on a point light when flames start for ambiance.
@@ -196,6 +201,7 @@ Turn on a point light when flames start for ambiance.
 * Single use.
 * Destructible.
 * Not avoidable.
+
 Players will have to attack and destroy the barricade to continue, forces them to deal with any enemies that may be streaming in.
 Make use of destructible mesh physics.
 ### Hero specific obstacles
@@ -203,6 +209,7 @@ Make use of destructible mesh physics.
 * Single use.
 * Destructible by specific hero class.
 * Avoidable.
+
 Certain obstacles will only be removable by certain classes, if the class is not present (dead), then the remaining players can make a longer way around the obstacle.
 
 # Enemies
