@@ -1,3 +1,278 @@
+## Mon Sept 18 2017
+
+## **Developers** 
+
+### Tin Lun 
+#### What did you get done
+- Got git sorted out
+- Compiled code to work with c++
+#### What do you want to get done
+- Rooms, Player, and AI
+#### whats in my way
+- Michael and Patty
+---
+
+### Josh
+#### What did you get done
+- Ai follows the player while maintaining a distance
+#### what do you want to get done
+- Fix pattys controller
+- Ally AI
+#### whats in my way
+- Nothing
+---
+
+### Maaz
+#### What did you get done
+- Helped Tom test his version of the game, works online
+#### what do you want to get done
+- Fix why host can move and others can't
+#### whats in my way
+- Nothing
+---
+
+### Tom
+> Missing
+#### What did you get done
+-
+#### what do you want to get done
+- 
+#### whats in my way
+- 
+---
+
+### Vraj
+> Took minutes 
+#### What did you get done
+- Spawning of rooms
+#### What do you want to get done
+- Implement player spawning when the rooms are created
+#### Whats in my way
+- Nothing
+---
+
+### Roebuck
+#### What did you get done
+- Installed visual code 2017
+- Finished spawning rooms
+#### what do you want to get done
+- Get it on prototype branch
+#### whats in my way
+- Everyone and Brent
+---
+
+### Dennmark
+#### What did you get done
+- Working on waiting room for the players
+#### What do you want to get done
+- Continue working on it and implementing preview of the map
+#### Whats in my way
+- Alot of stuff
+---
+
+### Tristin
+#### What did you get done
+- Trying to find open-source audio library
+#### what do you want to get done
+- Finding library and putting it on git
+#### whats in my way
+- Nothing
+---
+
+### Tony
+#### What did you get done
+- MISSING ON FRIDAY
+#### what do you want to get done
+- Helping Tristin out
+#### whats in my way
+- Nothing
+---
+
+### Hinnawi
+> Missing
+#### What did you get done
+- 
+#### what do you want to get done
+- 
+#### whats in my way
+- 
+---
+
+### Ted
+> Missing
+#### What did you get done
+- 
+#### What do you want to get done
+- 
+#### Whats in my way
+- 
+---
+
+### Nevada
+#### What did you get done
+- Struggled with github
+#### What do you want to get done
+- Learn git and get stuff on it
+#### Whats in my way
+- Nothing
+---
+
+### Omar
+#### What did you get done
+- Finished second part of character creation
+#### What do you want to get done
+- Get pictures from art team
+#### Whats in my way
+- Getting pictures
+---
+
+### Carlo
+#### What did you get done
+- Finished making items bounce out of chest
+#### What do you want to get done
+- Ask Jeff what to work on today
+#### Whats in my way
+- Nothing
+---
+
+### JP
+#### What did you get done
+- Ability to adjust the volume, saved values.
+#### what do you want to get done
+- Ingame pause menu, along with mute buttons for sound
+#### whats in my way
+- Nothing
+---
+
+### Jason
+#### What did you get done
+- Merged and helped few groups
+- Worked on GGD(traps and mechanics)
+### What do you want to get done
+- Merging more into prototype branch
+### Whats in my way
+- Controls
+---
+
+### Nedantis
+### What did you get done
+- Finished slime AI
+### What do you want to get done
+- Fix things in controls
+### Whats in my way
+- Trying to figure out pattys work
+---
+
+### Patty
+> Missing
+#### What did you get done
+- 
+#### what do you want to get done
+- 
+#### whats in my way
+- 
+---
+
+### Brent
+#### What did you get done
+- Worked on blueprints 
+#### What do you want to get done
+- Keep working on traps 
+#### Whats in my way
+- Nothing
+---
+
+### Jeff
+#### What did you get done
+- Updated rooms 
+- Took over pickups
+#### what do you want to get done
+- Assign Carlo pickups
+- Talk to art team regarding walls
+#### whats in my way
+- Nothing
+---
+
+### Kevin
+#### What did you get done
+- Github documentation
+#### What do you want to get done
+- Finish the documentation
+#### Whats in my way
+- Merge conflicts 
+--- 
+
+### Isaac
+#### What did you get done
+- Worked on HUD
+- Resolution
+#### what do you want to get done
+- Get it on git
+- Speak with other teams
+#### Whats in my way
+- Nothing
+--- 
+
+### Emilie
+> Missing
+#### What did you get done
+- 
+#### What do you want to get done
+- 
+#### Whats in my way
+- 
+---
+
+## **Artists** 
+
+### Mark
+> Missing
+#### What did you get done
+- 
+#### What do you want to get done
+- 
+#### Whats in my way
+- 
+---
+
+### Katie
+> Missing
+#### What did you get done
+- 
+#### What do you want to get done
+- 
+#### Whats in my way
+- 
+--- 
+
+### Dylan
+#### What did you get done
+- Main menu
+#### What do you want to get done
+- Continue working on main menu
+- Get a list of buttons 
+#### Whats in my way
+- Nothing
+---
+
+### Mark D
+#### What did you get done
+- Starting on walls
+#### what do you want to get done
+- Continue working on walls
+#### whats in my way
+- Nothing
+--- 
+
+### Ben G
+#### What did you get done
+- Got designs into mixamo
+#### What do you want to get done
+- Work on slime animations
+#### Whats in my way
+- Nothing
+--- 
+
 ## Friday Sept 15 2017
 
 ## **Developers** 
