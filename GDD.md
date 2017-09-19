@@ -214,18 +214,44 @@ Certain obstacles will only be removable by certain classes, if the class is not
 
 # Enemies
 There will be several dungeon monsters namely, skeletons, zombies, mimics, slimes and dragons.
+
 ## Skeleton
-Skeletons will be a part of the generic monster group, they will come in various classes.
+Skeletons will be a part of the generic monster group. They attack in big groups and are faster than the zombies. Versatile with their weaponry.
+* Health : Low
+* Damage : Moderate/Low
+* Speed : Moderate
+* Melee weapon attack
+* Ranged weapon attack
+
 ## Zombie
-Zombie stuff here.
+Zombies are healthier than skeletons at a slight cost of speed. Like the skeletons, they attack in groups. Like skeletons, they are versatile with their weaponry.
+* Health : Moderate/Low
+* Damage : Moderate/Low
+* Speed : Slow
+* Melee weapon attack
+* Ranged weapon attack
+
 ## Slime
-Slime stuff here.
+Not part of the generic monster group, spawned conservatively. Slime enemies will split into two enemies upon taking lethal damage. They will only split twice before the player can kill them for good. This extra power comes at a cost, slimes are slower than other enemies and pause to collect themselves after moving for a bit.
+* Health : High/Moderate/Low
+* Damage : Moderate/Low
+* Speed : Slow
+* Melee punch attack
+
 ## Mimic
 A mimic looks like a treasure chest, but will attack the player if they try to open it. 
-## Dragon
-Dragons are considered boss monsters for now.
-_more details required here_
+* Health : High
+* Damage : High
+* Speed : Moderate
+* Melee chomp attack
 
+## Dragon
+Dragons are considered boss monsters, they will have high damage close ranged attacks and moderate damage ranged attacks.
+* Health : Boss
+* Damage : High/Moderate
+* Speed : N.A
+* Melee claw/tail attack
+* Ranged flame attack
 
 # Multiplayer & Bonus Materials
 There will be co-op multiplayer for up to 4 players.
