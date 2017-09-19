@@ -16,7 +16,7 @@
 - Player walk 
 - Player attack sword 
 - Wizard casting spells
-- Trap - 
+- Trap
 
 ## Menu Music
 
