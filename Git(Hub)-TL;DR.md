@@ -113,7 +113,7 @@ git checkout Mechanics
 # pull to make sure your branch is up to date with remote first
 git pull 
 git merge newFeature
-# before pushing, make sure your project and feature works after merging your changes to the team branch
+# CRITICAL: MAKE SURE YOUR PROJECT WORKS BEFORE PUSHING!
 git push
 ```
 
