@@ -1,4 +1,5 @@
-## Ambiant Sounds (for dungeon)
+(please feel free to add any other sounds we may need)
+## Ambiance Sounds (for dungeon)
 
 - Water drips
 - Rats
