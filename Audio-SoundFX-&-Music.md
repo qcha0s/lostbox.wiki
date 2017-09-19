@@ -30,6 +30,7 @@
 - Flame Trap
 - Swinging Axes
 - Gas Trap
+- Boulder Trap
 - Barricades
 - Hero Specific Obstacles
 
