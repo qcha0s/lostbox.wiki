@@ -4,7 +4,7 @@ A lot of people have been slowed or stopped by Git and mulling through the entir
 
 `git clone https://github.com/qcha0s/lostbox.git`
 
-The clone command copies a repository to a new location. In this case it copies the online repository to your current folder called "lostbox" if you don't like that folder name for some reason you can use this:
+The clone command copies a repository to a new location. In this case it creates a new folder where you're currently at called "lostbox" and copies the contents of the online repository to the new folder. If you don't like that folder name for some reason you can use this:
 
 `git clone https://github.com/qcha0s/lostbox.git <your new folder name>`
 
