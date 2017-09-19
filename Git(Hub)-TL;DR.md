@@ -84,7 +84,7 @@ Sometimes your changes may not be ready for a commit, but you need apply changes
 
 ## Getting Repository Info:
 
-### Current Branch Btatus:
+### Current Branch Status:
 
 `git status`
 
