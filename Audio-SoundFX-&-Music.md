@@ -4,6 +4,7 @@
 - Rats
 - Torches
 - Puddles
+- Doors
 
 ## GUI / HUD Sounds 
 
