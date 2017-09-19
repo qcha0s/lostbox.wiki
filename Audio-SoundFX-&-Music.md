@@ -1,22 +1,23 @@
-## Ambiant Sounds 
+## Ambiant Sounds (for dungeon)
 
 - Water drips
-
-
+- Rats
+- Torches
+- 
 
 ## GUI / HUD Sounds 
 
-- mouse over button 
-- button click 
-- back button click 
-- chat typing sound 
+- Mouse over button 
+- Button click 
+- Back button click 
+- Chat typing sound 
  
 
 ## Gameplay Sounds 
-- player walk 
-- player attack sword 
-- wizard casting spells
-- trap - 
+- Player walk 
+- Player attack sword 
+- Wizard casting spells
+- Trap - 
 
 ## Menu Music
 
