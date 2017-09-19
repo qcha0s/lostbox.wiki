@@ -1,4 +1,6 @@
 # Week 2 (Sept 22):
+## Core - Kevin:
+[Weekly Build 2](https://github.com/qcha0s/lostbox/issues/57)
 ## Design Mechanics - Jeff:
 ## Networking - Tin:
 ## Sound - Ted:
