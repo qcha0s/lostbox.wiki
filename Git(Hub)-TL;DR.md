@@ -70,7 +70,7 @@ If your current branch is already tracking the branch you want to pull from you 
 
 Applies your local changes to the HEAD (latest commit) of the remote branch named `<name of remote branch>`. 
 
-If your current branch is already tracking the branch you want to pull from and has the same name as the remote branch, you can just run `git push` to push your changes to remote.
+If your current branch is already tracking the branch you want to push to and has the same name as the remote branch, you can just run `git push` to push your changes to remote.
 
 # Other Things to Keep in Mind:
 
