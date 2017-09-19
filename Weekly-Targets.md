@@ -1,3 +1,10 @@
+# Week 2 (Sept 22):
+## Design Mechanics - Jeff:
+## Networking - Tin:
+## Sound - Ted:
+## Story - Emilie:
+## Controls - Paddy:
+## UI - Nevada:
 # Week 1 (Sept 15):
 ## Design Mechanics - Jeff:
 * 16 rooms of the same size procedurally laid out.
