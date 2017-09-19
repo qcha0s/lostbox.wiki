@@ -24,7 +24,9 @@
 ## Hazards
 - Trap
 
-## Menu Music
+## Interactions
+- Doors
+- Chests
 
 ## Gameplay Music
 
