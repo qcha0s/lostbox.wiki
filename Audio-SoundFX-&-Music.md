@@ -7,7 +7,7 @@
 - Doors
 
 
-## GUI / HUD Sounds 
+## GUI / HUD Sounds / Main Menu / Character Selection
 
 - Mouse Over Buttons 
 - Button Click 
@@ -24,11 +24,16 @@
 
 
 ## Hazards
-- Trap
-
+- Spike(s) Trap
+- Arrow Trap
+- Flame Trap
+- Swinging Axes
+- Gas Trap
+- Barricades
+- Hero Specific Obstacles
 
 ## Interactions
-- Doors
+- Doors( unlocking, entering, exiting)
 - Chests
 - Shop Keeper
 
@@ -39,7 +44,7 @@
 - Spooky (eerie) 
 - Adventurous
 - In Combat/ Not In Combat
-
+- Lobby Screen
 
 
 
