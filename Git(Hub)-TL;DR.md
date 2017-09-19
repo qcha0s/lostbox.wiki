@@ -104,14 +104,16 @@ Assume I'm working on the Mechanics team:
 # this is a comment
 git clone https://github.com/qcha0s/lostbox.git
 git checkout Mechanics
+# you only have to do the above once. You'll probably want to create a new branch for each new feature though.
 git branch newFeature
-# made some changes to the project, added files, deleted files, etc
+# make some changes to the project, added files, deleted files, etc
 git add -A
 git commit -m "Implemented newFeature. Players can now use newFeature."
 git checkout Mechanics
-git pull # make sure your branch is up to date with remote first
+# pull to make sure your branch is up to date with remote first
+git pull 
 git merge newFeature
-# make sure your project and feature works after merging your changes to the team branch
+# before pushing, make sure your project and feature works after merging your changes to the team branch
 git push
 ```
 
