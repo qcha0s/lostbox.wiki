@@ -10,11 +10,11 @@
 
 ## GUI / HUD Sounds / Main Menu / Character Selection
 
-- Mouse Over Buttons 
+- Mouse Over Buttons/Menu Selection Sound
 - Button Click 
 - Back Button Click 
 - Chat Typing Sound 
- 
+
 
 ## Foley
 
