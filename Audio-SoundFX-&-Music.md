@@ -6,27 +6,32 @@
 - Puddles
 - Doors
 
- 
+
 ## GUI / HUD Sounds 
 
 - Mouse Over Buttons 
 - Button Click 
 - Back Button Click 
 - Chat Typing Sound 
-- 
  
+
 ## Foley
 
 - Player walk 
 - Player attack sword 
 - Wizard casting spells
+- Archer Bow Shot
+
 
 ## Hazards
 - Trap
 
+
 ## Interactions
 - Doors
 - Chests
+- Shop Keeper
+
 
 ## Gameplay Music
 
