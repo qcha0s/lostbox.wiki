@@ -34,7 +34,7 @@
 - Hero Specific Obstacles
 
 ## Interactions
-- Doors( unlocking, entering, exiting)
+- Doors( unlocking, entering, exiting, locked)
 - Chests
 - Shop Keeper
 
