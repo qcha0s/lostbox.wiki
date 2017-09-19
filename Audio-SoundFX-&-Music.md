@@ -14,7 +14,7 @@
 - Chat typing sound 
  
 
-## Gameplay Sounds 
+## Gameplay Sounds (PvE) 
 - Player walk 
 - Player attack sword 
 - Wizard casting spells
