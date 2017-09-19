@@ -1,3 +1,342 @@
+## Tuesday Sept. 19 2017
+
+## ** Developers ** 
+### Tin
+#### What did you get done?
+- Rooms replicated 
+#### What do you want to get done?
+ - work on lobby
+#### Whats in my way?
+- Nothing
+
+---
+
+### Maaz
+
+#### What Did you get done?
+-  helping tin test stuff over network
+- told Issac about UI multiplayer things
+
+#### What do you want to get done?
+- get things implemented into toms version
+
+#### Whats in my way?
+---
+
+
+### Tom
+
+#### What Did you get done?
+-  Worked on implementing LAN
+- Worked on trying to have a join message and players in lobby
+
+#### What do you want to get done?
+- merge my branch into networking
+- get player controls implemented
+- get LAN to work
+#### Whats in my way?
+- nothing
+---
+
+
+### vraj
+#### What did you get done?
+- working on procedual generation
+#### What do you want to get done?
+- get things spawning
+
+#### Whats in my way?
+
+---
+
+
+### robuck
+#### What did you get done?
+- helped jeff 
+- worked with jeff 
+#### What do you want to get done?
+- helping people with stuff
+- everyone is standing in his way
+#### Whats in my way?
+---
+
+
+### denmark
+#### What did you get done?
+- added player info for main menu
+
+#### What do you want to get done?
+- have a waiting lobby room
+- nothing in way
+
+#### Whats in my way?
+
+---
+
+
+### paddy
+#### What did you get done?
+- working on behaviours
+- to plug on characters 
+- converting behaviours
+- plug ins
+
+
+#### What do you want to get done?
+- sort out c++ issues
+
+#### Whats in my way?
+- cant collab with team team has probs merging in branch
+
+---
+
+
+### anthony
+#### What did you get done?
+- helped sound team 
+- git hub turorial 
+
+#### What do you want to get done?
+- revising github turotials
+- sound 
+- get together with team
+
+#### Whats in my way?
+- nothing
+---
+
+
+### tristain
+#### What did you get done?
+- put up wiki evrything we have done currently
+- found more sounds 
+
+#### What do you want to get done? 
+- test sounds
+- add to wiki
+- stand in wway nothing
+
+#### Whats in my way?
+- nothing 
+---
+
+
+### ted
+#### What did you get done?
+- found more sounds
+- working on ambiant myusiv
+- nothing in way
+
+#### Whats in my way?
+---
+
+
+### carlo 
+#### What did you get done?
+- pickups potions
+- nothing in way
+#### Whats in my way?
+
+---
+
+
+### nevada
+#### What did you get done?
+- working on learning git
+- ingame UI pushed to git
+- looking up sounds
+
+
+
+#### What do you want to get done?
+- going to ask about git 
+- going to make a branch
+
+#### Whats in my way?
+
+---
+
+
+### JP
+#### What did you get done?
+- created ingame pause menu
+
+#### What do you want to get done?
+- figure out other options for options menu
+
+
+#### Whats in my way?
+---
+
+
+### brent
+#### What did you get done?
+- talked to stevan
+- player controller to call damage
+- uploaded on git
+- many traps
+
+#### What do you want to get done?
+- work on trap delays
+- work on more traps
+- add traps to wiki
+
+#### Whats in my way?
+---
+
+
+### michael N
+#### What did you get done?
+- merged stuff into joshss branch
+- worked on ally ai pawn sensing
+#### What do you want to get done?
+
+- get slime enemy to split once health is below 0
+- talk to paddy to see about fixing control branch
+
+#### Whats in my way?
+---
+
+
+### josh
+#### What did you get done?
+- finished player control 
+- rotates towards mouse
+- merged with MN stuff in ally ai vbranch
+
+#### What do you want to get done?
+- fix merging conflicts with paddy
+
+#### Whats in my way?
+
+---
+
+
+### micheal h
+#### What did you get done?
+worked on mimic 
+
+#### What do you want to get done?
+- get mimics done 
+- fix merge conflicts
+#### Whats in my way?
+
+---
+
+
+### isaac
+#### What did you get done?
+- managing UI stuff 
+- changing menu UI stuff
+
+#### What do you want to get done?
+- work on merge conflicts with UI
+
+#### Whats in my way?
+
+---
+
+
+### jason 
+#### What did you get done?
+- delt with merge conflicts
+- worked on GDD scope
+- flushed out enemies 
+- added enemy animations
+- swing attacks
+- punch attacks on slime
+- pull in networking into prototyping
+- pulled room gen into proto
+
+#### What do you want to get done? 
+- get player movement in game
+#### What do you want to get done?
+- merge conflicst 
+
+#### Whats in my way?
+
+---
+
+
+### jeff
+#### What did you get done?
+- rooms now spawn 
+- chests 
+- enemies
+- improved code
+#### What do you want to get done? 
+- spawn traps
+- make base room into all the rooms that we want
+#### Whats in my way?
+
+---
+
+
+### kevin 
+#### What did you get done?
+- fixed git commits
+- worked on integration 
+- get a demo working by friday
+
+#### What do you want to get done? 
+- resolve merge conflicts
+- look into continous merge integration
+- merge branch that has a project where you can open the project
+
+#### Whats in my way?
+- messy branches
+- people not pushing things that work 
+
+---
+** Artists **
+
+### Mark D
+#### What did you get done?
+- wall variations
+- wall design 
+- level stuff
+
+#### Whats in my way?
+
+---
+
+
+### mark
+#### What did you get done?
+- worked on pickups
+
+#### What do you want to get done?
+- finish pickups
+
+#### Whats in my way?
+
+
+---
+
+ 
+### katie
+#### What did you get done?
+- playable character models
+- started working on monsters
+#### What do you want to get done?
+- finish charcater models and monsters
+
+
+#### Whats in my way?
+
+---
+
+
+### dylan
+#### What did you get done?
+main menu design 
+#### What do you want to get done?
+- main menu
+#### Whats in my way?
+
+
+
+
 ## Mon Sept 18 2017
 
 ## **Developers** 
