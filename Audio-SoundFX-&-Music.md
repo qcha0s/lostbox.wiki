@@ -6,20 +6,22 @@
 - Puddles
 - Doors
 
+ 
 ## GUI / HUD Sounds 
 
-- Mouse over button 
-- Button click 
-- Back button click 
-- Chat typing sound 
+- Mouse Over Buttons 
+- Button Click 
+- Back Button Click 
+- Chat Typing Sound 
+- 
  
-## Human Heroes
+## Foley
 
-- - Player walk 
+- Player walk 
 - Player attack sword 
 - Wizard casting spells
 
-## Environment
+## Hazards
 - Trap
 
 ## Menu Music
@@ -29,6 +31,8 @@
 - Suspense
 - Spooky (eerie) 
 - Adventurous
+- In Combat/ Not In Combat
+
 
 
 
