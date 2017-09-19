@@ -13,11 +13,13 @@
 - Back button click 
 - Chat typing sound 
  
+## Human Heroes
 
-## Gameplay Sounds (PvE) 
-- Player walk 
+- - Player walk 
 - Player attack sword 
 - Wizard casting spells
+
+## Environment
 - Trap
 
 ## Menu Music
