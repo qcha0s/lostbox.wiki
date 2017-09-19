@@ -18,13 +18,13 @@ Unless you want to create a branch from the default (Prototype) branch, you prob
 
 `git checkout <your team branch name>`
 
-`git checkout` does a lot of things. In this case it basically switches from your current branch to <your team branch name>.
+`git checkout` does a lot of things. In this case it basically switches from your current branch to `<your team branch name>`.
 
 ## Just a Local Branch:
 
 `git branch <your branch name>`
 
-Creates a branch with the same name as <your branch name>. The new branch starts at the commit you are currently at. If the branch already exists, git will yell at you.
+Creates a branch with the same name as `<your branch name>`. The new branch starts at the commit you are currently at. If the branch already exists, git will yell at you.
 
 ## A Branch That Tracks Another Branch on GitHub:
 
@@ -36,7 +36,7 @@ This is really useful for keeping a local copy of a branch on GitHub. Tracking a
 
 `git checkout <name of github branch>`
 
-This command will create a local branch named <name of github branch> locally which tracks <name of github branch> on github and switch to that branch. Basically several commands in one.
+This command will create a local branch named `<name of github branch>` locally which tracks `<name of github branch>` on github and switch to that branch. Basically several commands in one.
 
 # Committing Changes Locally:
 
@@ -60,7 +60,7 @@ Heads up: GitHub uses "origin" as the name the remote repository. This is why yo
 
 `git pull origin <GitHub branch name>`
 
-Gets the changes from <GitHub branch name> and applies them to your current local branch.
+Gets the changes from `<GitHub branch name>` and applies them to your current local branch.
 
 If your current branch is already tracking the branch you want to pull from you can just run `git pull` to apply the changes from remote.
 
@@ -68,7 +68,7 @@ If your current branch is already tracking the branch you want to pull from you 
 
 `git push origin HEAD:<name of remote branch>`
 
-Applies your local changes to the HEAD (latest commit) of the remote branch named <name of remote branch>. 
+Applies your local changes to the HEAD (latest commit) of the remote branch named `<name of remote branch>`. 
 
 If your current branch is already tracking the branch you want to pull from and has the same name as the remote branch, you can just run `git push` to push your changes to remote.
 
