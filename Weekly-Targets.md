@@ -19,10 +19,10 @@
   - Spike Trap (In Progress)
   - Fire Trap (Waiting for Assets)
 * Spawner
- - All are in Rooms
+  - All are in Rooms
 * Rooms
- - All Rooms are Up-To-Date
- - Always being adjusted
+  - All Rooms are Up-To-Date
+  - Always being adjusted
 ## Networking - Tin:
 * Basic game lobby. (players can connect to host)
 * Replicating meshes. (visible to all players)
