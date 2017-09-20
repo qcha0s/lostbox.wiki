@@ -2,17 +2,6 @@
 ## Core - Kevin:
 [Weekly Build 2](https://github.com/qcha0s/lostbox/issues/57)
 ## Design Mechanics - Jeff:
-## Networking - Tin:
-## Sound - Ted:
-- Placeholder sounds completed
-- Music production started
-## Story - Emilie:
-## Controls - Paddy:
-## UI - Nevada:
-# Week 1 (Sept 15):
-## Design Mechanics - Jeff:
-* 16 rooms of the same size procedurally laid out.
-* Functional doors allowing the player to move between rooms.
 * PickUp - InProgress 
   - Hopefully done before Week 2 Friday
 * Traps 
@@ -25,6 +14,17 @@
 * Rooms
   - All Rooms are Up-To-Date
   - Always being adjusted
+## Networking - Tin:
+## Sound - Ted:
+- Placeholder sounds completed
+- Music production started
+## Story - Emilie:
+## Controls - Paddy:
+## UI - Nevada:
+# Week 1 (Sept 15):
+## Design Mechanics - Jeff:
+* 16 rooms of the same size procedurally laid out.
+* Functional doors allowing the player to move between rooms.
 ## Networking - Tin:
 * Basic game lobby. (players can connect to host)
 * Replicating meshes. (visible to all players)
