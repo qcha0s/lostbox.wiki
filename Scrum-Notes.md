@@ -1,3 +1,276 @@
+## Wed Sept 20 2017
+
+## **Developers** 
+
+### Tin Lun 
+#### What did you get done
+- Player rotations replicating
+#### What do you want to get done
+- Merge with controls.
+#### whats in my way
+- Nothing for now
+---
+
+### Maaz
+#### What did you get done
+- Helped Tom fix his version for LAN
+#### what do you want to get done
+- Waiting for new network branch to be merged
+#### whats in my way
+- Whoever is merging
+---
+
+### Tom
+#### What did you get done
+- Maaz and I got LAN to work. Minor Bugs
+#### what do you want to get done
+- Work out some of the bugs, and start replication
+#### whats in my way
+- Updated prototype branch
+---
+
+### Vraj
+#### What did you get done
+- Rooms and Keys, 
+#### What do you want to get done
+- Putting up doors
+#### Whats in my way
+- Nothing
+---
+
+### Roebuck
+> Took minutes.
+#### What did you get done
+- Helped Vraj and others with cleaning up their blueprints
+#### what do you want to get done
+- Continue to help others
+#### whats in my way
+- Nothing
+---
+
+### Denn Mark
+> Absent
+#### What did you get done
+- I finished having players setup player info and setting server name. Also finished with waiting lobby widget.
+#### What do you want to get done
+- Finish the entire waiting lobby or be close to finishing it. 
+#### Whats in my way
+- The previously made blueprints of my teammates and use them in my waiting lobby and that they would still work.
+---
+
+### Patty
+#### What did you get done
+- Ally AI
+#### what do you want to get done
+- Merge with others, spawning different ally
+- Work with artists, get one of them to Jason
+#### Whats in my way
+- Nothing
+---
+
+### Tristin
+> Absent
+#### What did you get done
+- Found some assigned SFX
+#### what do you want to get done
+- Setup the beginnings of an Audio manager.
+#### whats in my way
+- Nothing
+---
+
+### Tony
+#### What did you get done
+- Figured out github, learned about polymorphism
+#### what do you want to get done
+- Help ted with audio for the wizards
+#### whats in my way
+- Nothing
+---
+
+### Ted
+#### What did you get done
+- Continue with music, change programs
+#### What do you want to get done
+- Find more sounds, work with Tony
+#### Whats in my way
+- Nothing
+---
+
+### Nevada
+#### What did you get done
+- Working on UI
+#### What do you want to get done
+- Talk to emilie about story
+- Putting Audio into UI
+#### Whats in my way
+- Needs player controller.
+---
+
+### Omar
+> Absent
+#### What did you get done
+- Tweaked Character selection menus
+#### What do you want to get done
+- Put pictures for characters into class selection
+#### Whats in my way
+- Need descriptions of the skeleton and zombie players.
+---
+
+### Carlo
+#### What did you get done
+- Change the item structure
+#### What do you want to get done
+- Item chests, ask lead for more things to do
+#### Whats in my way
+- Nothing
+---
+
+### JP
+#### What did you get done
+- Tweaked options
+#### what do you want to get done
+- Talk with UI Team about HUD
+#### whats in my way
+- Nothing
+---
+
+### Nedantis
+### What did you get done
+- Finished Slime AI, making it split when health reaches 0.
+- Little slimes die now.
+### What do you want to get done
+- Merge with Josh, resolve conflicts.
+### Whats in my way
+- Nothing
+---
+
+### Josh
+#### What did you get done
+- Ally AI faces the slimes(enemy detection)
+- Player controls into prototype
+#### what do you want to get done
+- Fix merge conflict
+#### whats in my way
+- Nothing
+---
+
+### Hinnawi
+#### What did you get done
+- Working on mimic controller 
+#### what do you want to get done
+- Finish the mimic
+#### whats in my way
+- Nothing
+---
+
+### Brent
+#### What did you get done
+- Fire trap, poison trap. Won't constantly retrigger.
+#### What do you want to get done
+- Effect on the character through poison trap.
+#### Whats in my way
+- Nothing
+---
+
+### Isaac
+#### What did you get done
+- Merge Conflicts, figuring out git.
+#### what do you want to get done
+- Work with Jason to get HUD together.
+- Delegate with team
+#### Whats in my way
+- Nothing
+--- 
+
+### Jeff
+#### What did you get done
+- Working on Rooms
+#### what do you want to get done
+- Adjusting the rooms
+#### whats in my way
+- Needs player controller to test interactions
+---
+
+### Jason
+#### What did you get done
+- Resolved a few merges
+- Helped around with regards to gameplay, general design
+- Prototyping has something to show
+### What do you want to get done
+- Helping more people
+### Whats in my way
+- Nothing
+---
+
+### Kevin
+#### What did you get done
+- Cleaned up Mechanics branch and resolved merge conflicts yesterday.
+#### What do you want to get done
+- Going to try to clean up Networking branch today
+#### Whats in my way
+- Nothing
+--- 
+
+### Emilie
+#### What did you get done
+- Don't have rabies. Character paragraphs
+#### What do you want to get done
+- Finish the paragraphs. Talk to mechanics about tutorial
+#### Whats in my way
+- Nothiong
+---
+
+## **Artists** 
+
+### Mark
+#### What did you get done
+- Finish modelling Key
+#### What do you want to get done
+- Start Dagger, Sword, Bow n Arrow
+#### Whats in my way
+- Nothing
+---
+
+### Katie
+#### What did you get done
+- Basic animations for 4 characters [Walk, death, idle]
+#### What do you want to get done
+- Get animations for other 8 characters
+#### Whats in my way
+- Nothing
+--- 
+
+### Dylan
+> Absent
+#### What did you get done
+- 
+#### What do you want to get done
+- 
+#### Whats in my way
+- 
+---
+
+### Mark D
+> Absent
+#### What did you get done
+- 
+#### what do you want to get done
+- 
+#### whats in my way
+- 
+--- 
+
+### Ben G
+#### What did you get done
+- Built Chest and Mimic
+#### What do you want to get done
+- Animate the slime [in 3DS Max]
+- Finish mimis
+#### Whats in my way
+- Learn how to 3DS Max
+--- 
+
+
 ## Tuesday Sept. 19 2017
 
 ## ** Developers ** 
