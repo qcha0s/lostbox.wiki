@@ -6,11 +6,11 @@
 
 ### Hero - Wiz Kid Lizz
 
-![Rendered Concept](http://robertfrench.ca/UEProject/HeroLori.png)
+![Rendered Concept](https://68.media.tumblr.com/4c55d80fa163574f79959976f1d033c5/tumblr_owljqzEMGp1qjtx1lo8_r1_250.png)
 
 ### Hero - Gone Rogue Hamu
 
-![Rendered Concept](https://68.media.tumblr.com/4c55d80fa163574f79959976f1d033c5/tumblr_owljqzEMGp1qjtx1lo8_r1_250.png)
+![Rendered Concept](https://68.media.tumblr.com/4d0c127a8b1da62d1285ae5d14929ccd/tumblr_owljqzEMGp1qjtx1lo3_250.png)
 
 ### Hero - Arch Rival Cory
 
