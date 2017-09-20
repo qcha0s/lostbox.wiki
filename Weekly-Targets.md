@@ -15,7 +15,7 @@
   - All Rooms are Up-To-Date
   - Always being adjusted
 ## Networking - Tin:
-  - Player movements replicated
+  - Player movements replicated ( wasd movement works )
   - Player rotations replicated
   - Enemies replicated
   - Rooms replicated
