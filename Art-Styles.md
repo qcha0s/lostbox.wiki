@@ -15,3 +15,35 @@
 ### Hero - Arch Rival Cory
 
 ![Rendered Concept](https://68.media.tumblr.com/d54b12e1aa4cb2015341dcf5738615a8/tumblr_owljqzEMGp1qjtx1lo1_250.png)
+
+### Zombie - Dead-icated Gary
+
+![Rendered Concept](https://68.media.tumblr.com/517a9b1e796f7fda2083a18e007cddbf/tumblr_owlk76slvv1qjtx1lo1_500.png)
+
+### Zombie - Brain Freeze Fred
+
+![Rendered Concept](https://68.media.tumblr.com/d2c3d71df4b32593043327ee633f2efe/tumblr_owlk76slvv1qjtx1lo2_500.png)
+
+### Zombie - Mindless Mini
+
+![Rendered Concept](https://68.media.tumblr.com/c15f8d34362733b47364aebc2f6343e3/tumblr_owljqzEMGp1qjtx1lo9_250.png)
+
+### Zombie - Bullseye Bill
+
+![Rendered Concept](https://68.media.tumblr.com/69a027d1af2183f24bf7072f3c959649/tumblr_owljqzEMGp1qjtx1lo10_r1_250.png)
+
+### Skelleton - Dance Femer Dave 
+
+![Rendered Concept](https://68.media.tumblr.com/28eeada22cca08df21a68cc8db9773cf/tumblr_owljqzEMGp1qjtx1lo5_250.png)
+
+### Skelleton - Funny Bone Suzy
+
+![Rendered Concept](https://68.media.tumblr.com/902618dfee1c6c70ef5934618cf83183/tumblr_owljqzEMGp1qjtx1lo6_250.png)
+
+### Skelleton - Bone Appetit Pete
+
+![Rendered Concept](https://68.media.tumblr.com/b6e6d0846d26892988eb8bf372b9cb06/tumblr_owljqzEMGp1qjtx1lo7_250.png)
+
+### Skelleton - No Body Bill
+
+![Rendered Concept](https://68.media.tumblr.com/7201b2c1a7861379e36f40b1facc6a90/tumblr_owljqzEMGp1qjtx1lo4_250.png)
