@@ -11,9 +11,18 @@
 ## Design Mechanics - Jeff:
 * 16 rooms of the same size procedurally laid out.
 * Functional doors allowing the player to move between rooms.
-* Some pickups. (type unspecified)
-* Some traps. (type unspecified)
-* Some spawners. (type unspecified)
+* PickUp - InProgress 
+  - Hopefully done before Week 2 Friday
+* Traps 
+  - Arrow Trap (Done/Can be Change)
+  - Boulder Trap (Done/Can be Change)
+  - Spike Trap (In Progress)
+  - Fire Trap (Waiting for Assets)
+* Spawner
+ - All are in Rooms
+* Rooms
+ - All Rooms are Up-To-Date
+ - Always being adjusted
 ## Networking - Tin:
 * Basic game lobby. (players can connect to host)
 * Replicating meshes. (visible to all players)
