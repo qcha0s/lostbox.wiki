@@ -18,11 +18,11 @@
 
 ### Zombie - Dead-icated Gary
 
-![Rendered Concept](https://68.media.tumblr.com/517a9b1e796f7fda2083a18e007cddbf/tumblr_owlk76slvv1qjtx1lo1_500.png)
+![Rendered Concept](https://68.media.tumblr.com/61d08d83bebafe5fce93b8ee7ef07031/tumblr_owlk76slvv1qjtx1lo1_r1_250.png)
 
 ### Zombie - Brain Freeze Fred
 
-![Rendered Concept](https://68.media.tumblr.com/d2c3d71df4b32593043327ee633f2efe/tumblr_owlk76slvv1qjtx1lo2_500.png)
+![Rendered Concept](https://68.media.tumblr.com/8623c69c931c3b9972a3a5c17428fdd7/tumblr_owlk76slvv1qjtx1lo2_r1_250.png)
 
 ### Zombie - Mindless Mini
 
