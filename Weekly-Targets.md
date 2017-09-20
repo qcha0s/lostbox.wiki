@@ -4,6 +4,8 @@
 ## Design Mechanics - Jeff:
 ## Networking - Tin:
 ## Sound - Ted:
+- Placeholder sounds completed
+- Music production started
 ## Story - Emilie:
 ## Controls - Paddy:
 ## UI - Nevada:
