@@ -15,6 +15,12 @@
   - All Rooms are Up-To-Date
   - Always being adjusted
 ## Networking - Tin:
+  - Player movements replicated
+  - Player rotations replicated
+  - Enemies replicated
+  - Rooms replicated
+  - Steam/LAN search for servers
+  - Lobby for players to join before starting game
 ## Sound - Ted:
 - Placeholder sounds completed
 - Music production started
