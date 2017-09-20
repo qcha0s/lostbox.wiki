@@ -25,7 +25,7 @@
 
 
 ### Tom
-
+>Took minutes
 #### What Did you get done?
 -  Worked on implementing LAN
 - Worked on trying to have a join message and players in lobby
