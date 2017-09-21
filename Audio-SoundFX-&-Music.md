@@ -28,6 +28,7 @@
 - Spike(s) Trap
 - Arrow Trap
 - Flame Trap
+- Poison Trap
 - Swinging Axes
 - Gas Trap
 - Boulder Trap
