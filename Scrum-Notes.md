@@ -217,7 +217,7 @@
 #### What do you want to get done
 - Finish the paragraphs. Talk to mechanics about tutorial
 #### Whats in my way
-- Nothiong
+- Nothing
 ---
 
 ## **Artists** 
