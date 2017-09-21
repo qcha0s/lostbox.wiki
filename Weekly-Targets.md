@@ -27,6 +27,9 @@
 ## Story - Emilie:
 ## Controls - Paddy:
 ## UI - Nevada:
+*Have all UI branches/widgets connected to main HUD
+*Have working player bluepprint to connect In game UI 
+*Add Animations to widget components  
 # Week 1 (Sept 15):
 ## Design Mechanics - Jeff:
 * 16 rooms of the same size procedurally laid out.
