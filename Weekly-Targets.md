@@ -26,6 +26,9 @@
 - Music production started
 ## Story - Emilie:
 ## Controls - Paddy:
+- 4 Playable Hero Characters with Animations with heal and death calculations.
+- Finished Slime Enemy which attacks, Damages, Can die, Splits into two.
+- Rough but playable Enemy AI who follows Player Character and attacks nearest enemy.
 ## UI - Nevada:
 *Have all UI branches/widgets connected to main HUD
 *Have working player bluepprint to connect In game UI 
