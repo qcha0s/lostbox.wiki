@@ -1,3 +1,237 @@
+## Thurs Sept 21 2017
+
+## **Developers** 
+
+### Tin Lun 
+#### What did you get done
+- Handed blueprint to Josh, made sure steam is working
+#### What do you want to get done
+- Make sure Ai replicates over network
+#### whats in my way
+- Nothing for now
+---
+### Maaz
+#### What did you get done
+- Waiting for merging of networking and prototype
+#### what do you want to get done
+- Implementing the lobby system
+#### whats in my way
+- If the lobby is done
+---
+### Tom
+#### What did you get done
+- Implementing networking
+#### what do you want to get done
+- Replication of stuff inside the game
+#### whats in my way
+- Everybody elses stuff
+---
+### Vraj
+#### What did you get done
+- Spawn the doors
+#### What do you want to get done
+- Doing the spawning of doors
+#### Whats in my way
+- NOthing
+---
+### Roebuck
+#### What did you get done
+- Nothing
+#### what do you want to get done
+- Help with the audio manager
+#### whats in my way
+- Tristan
+---
+### Denn Mark
+#### What did you get done
+- Almost done with waiting lobby graphs
+#### What do you want to get done
+- Finish the actual waiting lobby
+#### Whats in my way
+- Using the previously made blueprints and make it work in the lobby
+---
+### Patty
+#### What did you get done
+- Heroes and animated
+#### what do you want to get done
+- Turning animations and damage interface
+#### Whats in my way
+- Nothing
+---
+### Tristin
+#### What did you get done
+- Setup a branch for audio, found out how to assign sounds, and produced sounds
+#### what do you want to get done
+- Finding assigned sfx, read more on how to mix and match sounds
+#### whats in my way
+- Nothing
+---
+### Tony
+#### What did you get done
+- Help sound team
+#### what do you want to get done
+- Help Patty
+#### whats in my way
+- Nothing
+---
+### Ted
+> Absent
+#### What did you get done
+- 
+#### What do you want to get done
+- 
+#### Whats in my way
+- 
+---
+### Nevada
+> Late
+#### What did you get done
+-
+#### What do you want to get done
+-
+#### Whats in my way
+- 
+---
+### Omar
+#### What did you get done
+- Pretty much finished with character creation screen
+#### What do you want to get done
+- Get it working with other blueprints
+#### Whats in my way
+- Character description for character
+---
+### Carlo
+#### What did you get done
+- Keys
+#### What do you want to get done
+- Help jeff with rooms
+#### Whats in my way
+- Nothing
+---
+### JP
+#### What did you get done
+- Pushed and made selection screen
+#### what do you want to get done
+- Decorate buttons of the HUDS and widgets
+#### whats in my way
+- Nothing
+---
+### Nedantis
+### What did you get done
+- Merge with Josh's branch
+### What do you want to get done
+- Optimize slime AI
+### Whats in my way
+- Nothing
+---
+### Brent
+#### What did you get done
+- Poison trap, pushed and pulled
+#### what do you want to get done
+- Get the lost branch 
+#### whats in my way
+- Retrieving lost files
+---
+### Hinnawi
+#### What did you get done
+- Mimic
+#### what do you want to get done
+- Mimic AI to follow the player
+#### whats in my way
+- NOthing
+---
+### Josh
+#### What did you get done
+- Helped mike with ledges, ai shoot other ai
+#### What do you want to get done
+- Optimize the shooting
+#### Whats in my way
+- Nothing
+---
+### Isaac
+#### What did you get done
+- HUD working
+#### what do you want to get done
+- Check other people files 
+#### Whats in my way
+- Nothing
+--- 
+### Jeff
+#### What did you get done
+- Have a door in the room
+#### what do you want to get done
+- Continue working on the door
+#### whats in my way
+- Visual Studio
+---
+### Jason
+#### What did you get done
+- Helped where he is needed, helped with other's code design to make it better
+### What do you want to get done
+- Get player working for everyone else
+### Whats in my way
+- NOthing
+---
+### Kevin
+> Absent
+#### What did you get done
+- Merged networking and prototype and helped with merge conflicts
+#### What do you want to get done
+- Resolve conflicts merging to Mechanics and Prototype
+#### Whats in my way
+- Nothing
+--- 
+### Emilie
+#### What did you get done
+- Working on character progress, and tutorial
+#### What do you want to get done
+- Starting the tutorial script, setting up voices
+#### Whats in my way
+- Nothing
+---
+## **Artists** 
+### Mark
+> Absent
+#### What did you get done
+- 
+#### What do you want to get done
+- 
+#### Whats in my way
+- 
+---
+### Katie
+#### What did you get done
+- Started resizing the 3d models
+#### What do you want to get done
+- Resizing
+#### Whats in my way
+- Symmetricallity of human bone
+--- 
+### Dylan
+#### What did you get done
+- Nothing
+#### What do you want to get done
+- Upload buttons for the main menu
+#### Whats in my way
+- Don't know where to upload
+---
+### Mark D
+#### What did you get done
+- Done with wall designs
+#### what do you want to get done
+- Upload the wall designs
+#### whats in my way
+- Nothing
+--- 
+### Ben G
+#### What did you get done
+- Finsished designing the chest and mimic
+#### What do you want to get done
+- animating the mimic and chest
+#### Whats in my way
+- 3ds max
+--
+
 ## Wed Sept 20 2017
 
 ## **Developers** 
