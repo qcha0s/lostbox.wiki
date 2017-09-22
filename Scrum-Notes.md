@@ -1,3 +1,239 @@
+## Thurs Sept 22 2017
+
+## **Developers** 
+
+### Tin Lun 
+#### What did you get done
+- Servers to launch prototype branch, broke it and fixed it
+#### What do you want to get done
+- Spawning items in the room, spawning Ai
+#### whats in my way
+- You guys
+---
+### Maaz
+#### What did you get done
+- Waiting for merging of networking and prototype
+#### what do you want to get done
+- Implementing the lobby system
+#### whats in my way
+- If the lobby is done
+---
+### Tom
+#### What did you get done
+- Got map to load in 
+#### what do you want to get done
+- Replication of stuff inside the game
+#### whats in my way
+- Everybody elses stuff
+---
+### Vraj
+#### What did you get done
+- Get the doors up
+#### What do you want to get done
+- Doing the spawning of doors
+#### Whats in my way
+- NOthing
+---
+### Roebuck
+#### What did you get done
+- Helped other with tech issues
+#### what do you want to get done
+- Finnish up procedural gen
+#### whats in my way
+- Tristan
+---
+### Denn Mark
+#### What did you get done
+- Network lobby
+#### What do you want to get done
+- Fix usename issue
+#### Whats in my way
+- Nothing
+### Patty
+#### What did you get done
+- Animation state machines, attacking , health 
+#### what do you want to get done
+- Skeletons animations
+#### Whats in my way
+- Nothing
+---
+### Tristin
+#### What did you get done
+-  Watching tutorials on Ableton push
+#### what do you want to get done
+- Getting help with audio manager, make some sounds with the push, organize sound library
+#### whats in my way
+- Nothing
+---
+### Tony
+#### What did you get done
+- Help sound team
+#### what do you want to get done
+- Help Patty
+#### whats in my way
+- Nothing
+---
+### Ted
+> Absent
+#### What did you get done
+- 
+#### What do you want to get done
+- 
+#### Whats in my way
+- 
+---
+### Nevada
+> Late
+#### What did you get done
+-
+#### What do you want to get done
+-
+#### Whats in my way
+- 
+---
+### Omar
+#### What did you get done
+- Pretty much finished with character creation screen
+#### What do you want to get done
+- Get it working with other blueprints
+#### Whats in my way
+- Character description for character
+---
+### Carlo
+#### What did you get done
+- Added thing to the rooms (items)
+#### What do you want to get done
+- Continue on
+#### Whats in my way
+- Nothing
+---
+### JP
+#### What did you get done
+- Worked on his HUD class
+#### what do you want to get done
+- Continue with previous work, Talk with artists about main menu design
+#### whats in my way
+- Nothing
+---
+### Nedantis
+### What did you get done
+- Optimized slime and made a zombie enemy Ai
+### What do you want to get done
+- Wants to make the slime shoot acid.
+### Whats in my way
+- Nothing
+---
+### Brent
+#### What did you get done
+- Poison trap, pushed and pulled
+#### what do you want to get done
+- Get the lost branch 
+#### whats in my way
+- Retrieving lost files
+---
+### Hinnawi
+#### What did you get done
+- Mimic
+#### what do you want to get done
+- Mimic AI to follow the player
+#### whats in my way
+- NOthing
+---
+### Josh
+#### What did you get done
+- Helped mike with ledges, ai shoot other ai
+#### What do you want to get done
+- Optimize the shooting
+#### Whats in my way
+- Nothing
+---
+### Isaac
+#### What did you get done
+- Connecting all widgets to HUD class
+#### what do you want to get done
+- Plans on talking with Jaype and the others. Going to undertake the button mapping.
+#### Whats in my way
+- Nothing
+--- 
+### Jeff
+#### What did you get done
+- Fixed the problem accessing project. 
+#### what do you want to get done
+- catch up on yesterday.
+- Visual Studio
+---
+### Jason
+#### What did you get done
+- Helped where he is needed, added to the TDD. 
+### What do you want to get done
+- Going to get mechanics and ai merged.
+### Whats in my way
+- NOthing
+---
+### Kevin
+> Absent
+#### What did you get done
+- Merged networking and prototype and helped with merge conflicts
+#### What do you want to get done
+- Resolve conflicts merging to Mechanics and Prototype
+#### Whats in my way
+- Nothing
+--- 
+### Emilie
+#### What did you get done
+- Character creation 
+#### What do you want to get done
+- Tutorial script
+#### Whats in my way
+- Nothing
+---
+## **Artists** 
+### Mark
+> Absent
+#### What did you get done
+- 
+#### What do you want to get done
+- 
+#### Whats in my way
+- 
+---
+### Katie
+#### What did you get done
+- Started playable skeltonss
+#### What do you want to get done
+- Rigging Zombies
+#### Whats in my way
+- Nothing
+--- 
+### Dylan
+#### What did you get done
+- Nothing
+#### What do you want to get done
+- Get specs on character design screen
+#### Whats in my way
+- Don't know where to upload
+---
+### Mark D
+#### What did you get done
+- Working on sword
+#### what do you want to get done
+- Upload the wall designs
+#### whats in my way
+- Nothing
+--- 
+### Ben G
+#### What did you get done
+- Finsished designing the chest and mimic
+#### What do you want to get done
+- Workiung in 3ds
+
+### Whats in my way
+- 3ds max
+--
+
+## Wed Sept 20 2017
+
+## **Developers** 
 ## Thurs Sept 21 2017
 
 ## **Developers** 
