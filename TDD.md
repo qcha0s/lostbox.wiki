@@ -9,19 +9,16 @@ Set up source control in your unreal editor.
 * Double check it is the correct repository.
 
 ## Actors that need to be able to take damage
-We need a TakeDamage function in every actor that can be damaged (yes even the traps).
-This TakeDamage function will be called from the actor that is damaging it. 
-For example: A bullet will hit an enemy and call that enemy's TakeDamage function while plugging in the bullet's damage into it.
-Simple implementation:
-* Create a function
-* Call it TakeDamage
-* Give it an input
-* Call the input Damage and make it a float
-* In the function, decrement the health of the actor by the Damage that was plugged in and set it
-* Then check if the actor is still alive
-* If alive, do nothing
-* If dead, call another function that will handle death
-* This pretty much needs to be in all Heroes/Enemies and anything destructible
-This will allow us to damage any of the above, with any damage value, from any weapon/trap.
+Controls have setup a damage interface that will handle damage dealt to/by actors.
+To set your actor up to work through this interface you are required to do the following:
+1. Open up the actor you want to deal/take damage
+2. At the top go to class settings
+3. On the right set the parent class to base actor (this ensures it has health and can take the damage interface)
+4. Below that add a new interface
+5. Search for 'damageinterface' and add it
+6. now you can create a custom event('TakeDamage') with input of type float('damage')
+7. From the executable type 'Affect health' and place that node
+8. plug damage into delta and you are done
+'Affect health' basically decrements health by the damage inputted, sets it and also sets the 'isAlive' Boolean in the parent class.
 
 
