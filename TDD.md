@@ -64,4 +64,4 @@ We should be doing polymorphism in everything. It is silly to cast more than onc
      * Ranged_AI
          * (friendly and enemy variations)
 
-There are probably more, that can be simplified but I think you get the idea. If unsure how to create children off of a parent or attach a new parent to existing children either ask someone or research it.
+There are probably more that can be simplified but I think you get the idea. If unsure how to create children off of a parent or attach a new parent to existing children either ask someone or research it.
