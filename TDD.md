@@ -19,6 +19,7 @@ To set your actor up to work through this interface you are required to do the f
 * now you can create a custom event('TakeDamage') with input of type float('damage')
 * From the executable type 'Affect health' and place that node
 * plug damage into delta and you are done
+
 'Affect health' basically decrements health by the damage inputted, sets it and also sets the 'isAlive' Boolean in the parent class.
 
 
