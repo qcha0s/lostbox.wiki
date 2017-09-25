@@ -4,9 +4,9 @@
 
 ### Tin Lun 
 #### What did you get done
--helped denn mark, went over weapons with Paddy. networking integration with steam
+- helped denn mark, went over weapons with Paddy. networking integration with steam
 #### What do you want to get done
--help denn mark with C++
+- help denn mark with C++
 #### whats in my way
 - how to get controls to merge branches
 ---
