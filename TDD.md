@@ -41,7 +41,7 @@ For examples sake lets look at traps and find common functionality among them:
 
 If we made one base class that had all of the above and called it **Base_Trap** we could make many traps that would all inherit the functionality of **Base_Trap**. That way if we were to collide with a trap, in order to make it do anything we would just need to confirm whether it was a **Base_Trap** or not (1 cast versus many).
 
-### TLDNR
+### TLDR
 We should be doing polymorphism in everything. It is silly to cast more than once or twice for anything. Ideally we should have the following:
 1. Base_Character
      * Base_Hero
