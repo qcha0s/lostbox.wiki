@@ -1,3 +1,261 @@
+## Mon Sept 25 2017
+
+## **Developers** 
+
+### Tin Lun 
+#### What did you get done
+-helped denn mark, went over weapons with Paddy. networking integration with steam
+#### What do you want to get done
+-help denn mark with C++
+#### whats in my way
+- how to get controls to merge branches
+---
+
+### Maaz
+#### What did you get done
+- not much, waiting on denn mark
+#### what do you want to get done
+- work on branch
+#### whats in my way
+- nothing
+---
+
+### Tom
+#### What did you get done
+- fixed problem in prototype, merging steam with lobby
+#### what do you want to get done
+- finish merging steam with lobby
+#### whats in my way
+- nothing
+---
+
+### Vraj
+#### What did you get done
+- finish spawning of rooms w/ roebuck
+#### What do you want to get done
+- helping others
+#### Whats in my way
+- nothing
+---
+
+### Roebuck
+#### What did you get done
+- fixed algorythm w/ vraj
+#### what do you want to get done
+- helping carolo with spawner
+#### whats in my way
+- nothing
+---
+
+### Denn Mark
+#### What did you get done
+- waiting for lobby merge,
+#### What do you want to get done
+- to merge branches
+#### Whats in my way
+- cant open project
+---
+
+### Patty
+#### What did you get done
+- getting animations sorted
+#### what do you want to get done
+- character animations,
+#### Whats in my way
+- nothing
+---
+
+### Tristin
+#### What did you get done
+- 
+#### what do you want to get done
+- 
+#### whats in my way
+-
+---
+
+### Tony
+#### What did you get done
+- 
+#### what do you want to get done
+- 
+#### whats in my way
+- 
+---
+
+### Ted
+#### What did you get done
+- not much, was bed-ridden
+#### What do you want to get done
+- finish music, etc
+#### Whats in my way
+- audio programs
+---
+
+### Nevada
+#### What did you get done
+-
+#### What do you want to get done
+-
+#### Whats in my way
+- 
+---
+
+### Omar
+#### What did you get done
+- spectate screen, game over widgets
+#### What do you want to get done
+- tweeking menu screen, github
+#### Whats in my way
+- github
+---
+
+### Carlo
+#### What did you get done
+- more or less nothing
+#### What do you want to get done
+- fix spawner 
+#### Whats in my way
+- 
+---
+
+### JP
+#### What did you get done
+- decorate widgets
+#### what do you want to get done
+- tweek volbumes etc
+#### whats in my way
+- nothing
+---
+
+### Nedantis
+### What did you get done
+- mummy model animations, found out paddy did that already
+### What do you want to get done
+- other anime
+### Whats in my way
+- nothing
+---
+
+### Josh
+#### What did you get done
+- AI work, 
+#### what do you want to get done
+- fix bugs with AI
+#### whats in my way
+- nothing
+---
+
+### Hinnawi
+#### What did you get done
+- got sick, mimic to follow enemy
+#### what do you want to get done
+- other AI
+#### whats in my way
+-nothing
+---
+
+### Brent
+#### What did you get done
+- lookingat videos for barricades,
+#### What do you want to get done
+- look through tdd, finish barricade.
+#### Whats in my way
+- noting
+---
+
+### Isaac
+#### What did you get done
+- decorating UI, button mapping
+#### what do you want to get done
+- button mapping
+#### Whats in my way
+- nothing
+--- 
+
+### Jeff
+#### What did you get done
+- final tweeks of rooms
+#### what do you want to get done
+- talk to story team, talk to Vraj about boss room
+#### whats in my way
+- nothing
+---
+
+### Jason
+#### What did you get done
+- merged mechanics, put up docs for damage interface
+### What do you want to get done
+- controls in prototyping
+### Whats in my way
+- nothing
+---
+
+### Kevin
+#### What did you get done
+- 
+#### What do you want to get done
+- 
+#### Whats in my way
+- 
+--- 
+
+### Emilie
+#### What did you get done
+- finished script, 
+#### What do you want to get done
+- talk about recording session with story team
+#### Whats in my way
+- nothing
+---
+
+## **Artists** 
+
+### Mark
+#### What did you get done
+- made 2d poition
+#### What do you want to get done
+- change 2d potion into 3d
+#### Whats in my way
+- nothing
+---
+
+### Katie
+#### What did you get done
+- started doing everyone elses job
+#### What do you want to get done
+- doesn't know what to do now
+#### Whats in my way
+- nothing
+--- 
+
+### Dylan
+#### What did you get done
+- 
+#### What do you want to get done
+- 
+#### Whats in my way
+- 
+---
+
+### Mark D
+#### What did you get done
+- 
+#### what do you want to get done
+- 
+#### whats in my way
+- 
+--- 
+
+### Ben G
+#### What did you get done
+- making spawners for enemies
+#### What do you want to get done
+- make prototype for portal, work on animations
+#### Whats in my way
+- rigging characters
+--- 
+
 ## Thurs Sept 22 2017
 
 ## **Developers** 
