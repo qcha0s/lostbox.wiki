@@ -1,3 +1,18 @@
+# Week 3 (Sept 29):
+## Core - Kevin:
+* Weekly Build 3
+## Design Mechanics - Jeff:
+
+## Networking - Tin:
+
+## Sound - Ted:
+
+## Story - Emilie:
+
+## Controls - Paddy:
+
+## UI - Nevada:
+
 # Week 2 (Sept 22):
 ## Core - Kevin:
 [Weekly Build 2](https://github.com/qcha0s/lostbox/issues/57)
