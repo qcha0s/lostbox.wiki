@@ -1,3 +1,270 @@
+## Tues Sept 26 2017
+
+## **Developers** 
+
+### Tin Lun 
+#### What did you get done
+- Added another node for rooms for it to run only on the server
+- Aded replication in the room for server client
+#### What do you want to get done
+- Wants to test Prototype and Spawner branch
+#### whats in my way
+- Current Prototype branch is busted
+---
+
+### Maaz
+#### What did you get done
+- Merge in rooms and lobbies in the branch
+#### what do you want to get done
+- Fix merge conflict
+#### whats in my way
+- Nothing
+---
+
+### Tom
+#### What did you get done
+- Push lobby system onto branch 
+#### what do you want to get done
+- Meet with UI group to talk on how it will look
+#### whats in my way
+- Nothing
+---
+
+### Vraj
+#### What did you get done
+- Took on Dragon Mechanics
+#### What do you want to get done
+- Finalize boss layout
+#### Whats in my way
+- Nothing
+---
+
+### Roebuck
+#### What did you get done
+- Helped out a bunch of people
+#### what do you want to get done
+- Wants to fix Spawner and talk with Tristin about Audio Manager
+#### whats in my way
+- Nothing
+---
+
+### Denn Mark
+#### What did you get done
+- Fixed UE problem not opening
+#### What do you want to get done
+- Finish merging
+#### Whats in my way
+- Nothing
+---
+
+### Patty
+>absent
+#### What did you get done
+- 
+#### what do you want to get done
+- 
+#### Whats in my way
+-
+---
+
+### Tristin
+#### What did you get done
+- Found sound assets to be use in the game
+- Learned sound antinuation
+#### what do you want to get done
+- Add the sound assets in the actual game
+#### whats in my way
+- Nothing
+---
+
+### Tony
+#### What did you get done
+- Absent
+#### what do you want to get done
+- Regroup with teammates
+#### whats in my way
+- Nothing
+---
+
+### Ted
+>absent
+#### What did you get done
+- 
+#### What do you want to get done
+- 
+#### Whats in my way
+- 
+---
+
+### Nevada
+>late
+#### What did you get done
+-
+#### What do you want to get done
+-
+#### Whats in my way
+- 
+---
+
+### Omar
+>late
+#### What did you get done
+-
+#### What do you want to get done
+- 
+#### Whats in my way
+-
+---
+
+### Carlo
+>took minutes
+#### What did you get done
+- Started looking up for projectiles to be used on the dragon
+#### What do you want to get done
+- Continue working on the projectiles
+#### Whats in my way
+- Looking for a good tutorial on them
+---
+
+### JP
+#### What did you get done
+- Add some animation to the option UI
+#### what do you want to get done
+- Talk with the UI team about the game resolution
+#### whats in my way
+- Nothing
+---
+
+### Brent
+#### What did you get done
+- Watch vid  abouts traps and fixed issues with the traps
+#### What do you want to get done
+- Continue on the barricades and tweak the traps
+#### Whats in my way
+- Take Damage Function
+---
+
+### Nedantis
+### What did you get done
+- Merge with control branch and fix proj
+### What do you want to get done
+- Ask patty for things to do and start working on the Dragon AI
+### Whats in my way
+- Nothing
+---
+
+### Josh
+#### What did you get done
+- Helped with merging with Patty with controls
+#### what do you want to get done
+- Get back with bugs with AI
+#### whats in my way
+- Nothing
+---
+
+### Hinnawi
+#### What did you get done
+- Watch mimic video
+#### what do you want to get done
+- Tweak the mimic AI and
+#### whats in my way
+- Nothing
+---
+
+### Isaac
+#### What did you get done
+- Decorating the UI and make sure it works
+#### what do you want to get done
+- Test resolution and merge with prototype
+#### Whats in my way
+- Nothing
+--- 
+
+### Jeff
+#### What did you get done
+- Made southern wall materials and talk to story for the tutorial room and boss room and dragon 
+#### what do you want to get done
+- Finalize the boss room and start working on it	
+#### whats in my way
+- Nothing
+---
+
+### Jason
+#### What did you get done
+- Helped with design decision and rooms and merge conflict with controls make a decision with 
+### What do you want to get done
+- C++ to continue or not or BP only get ui with prototyping
+### Whats in my way
+- Nothing
+---
+
+### Kevin
+#### What did you get done
+- Sick
+#### What do you want to get done
+- Fix the packaging issue and C++ 
+#### Whats in my way
+- Nothing
+--- 
+
+### Emilie
+#### What did you get done
+- Got the script online to wiki
+#### What do you want to get done
+- See upstairs for recording voices
+#### Whats in my way
+- Nothing
+---
+
+## **Artists** 
+
+### Mark
+>absent
+#### What did you get done
+- 
+#### What do you want to get done
+- 
+#### Whats in my way
+- 
+---
+
+### Katie
+#### What did you get done
+- Draw a picuture for the start menu
+#### What do you want to get done
+- finish drawing
+#### Whats in my way
+- cold
+--- 
+
+### Dylan
+#### What did you get done
+- absetnt
+#### What do you want to get done
+- start working on the floor trap
+#### Whats in my way
+- nothing
+---
+
+### Mark D
+
+#### What did you get done
+- finish on wall design
+#### what do you want to get done
+- submit all wall design
+#### whats in my way
+- nothing
+--- 
+
+### Ben G
+>absent
+#### What did you get done
+- 
+#### What do you want to get done
+- 
+#### Whats in my way
+- 
+--- 
 ## Mon Sept 25 2017
 
 ## **Developers** 
