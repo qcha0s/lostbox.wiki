@@ -66,6 +66,7 @@
 ---
 
 ### Tristin
+> Absent
 #### What did you get done
 - 
 #### what do you want to get done
@@ -75,6 +76,7 @@
 ---
 
 ### Tony
+> Absent
 #### What did you get done
 - 
 #### what do you want to get done
@@ -84,6 +86,7 @@
 ---
 
 ### Ted
+> Took minutes
 #### What did you get done
 - not much, was bed-ridden
 #### What do you want to get done
@@ -93,6 +96,7 @@
 ---
 
 ### Nevada
+> Late
 #### What did you get done
 -
 #### What do you want to get done
@@ -152,7 +156,7 @@
 #### what do you want to get done
 - other AI
 #### whats in my way
--nothing
+- nothing
 ---
 
 ### Brent
@@ -192,6 +196,7 @@
 ---
 
 ### Kevin
+> Absent
 #### What did you get done
 - 
 #### What do you want to get done
@@ -230,6 +235,7 @@
 --- 
 
 ### Dylan
+> Absent
 #### What did you get done
 - 
 #### What do you want to get done
@@ -239,6 +245,7 @@
 ---
 
 ### Mark D
+> Absent
 #### What did you get done
 - 
 #### what do you want to get done
