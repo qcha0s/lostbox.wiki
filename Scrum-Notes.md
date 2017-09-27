@@ -1,3 +1,272 @@
+## Wed Sept 27 2017
+
+## **Developers** 
+
+### Tin Lun 
+#### What did you get done
+- Talk to Carlos about spawner and items
+#### What do you want to get done
+- Talk to whomever about characters
+#### whats in my way
+- Cant package other branches
+---
+
+### Josh
+#### What did you get done
+- Fix problem with files
+#### what do you want to get done
+- Implement base characters with new AI
+#### whats in my way
+- nothing
+---
+
+### Maaz
+#### What did you get done
+- Fix chat issue
+#### what do you want to get done
+- Put actual lobby
+#### whats in my way
+- nothing
+---
+
+### Tom
+#### What did you get done
+- Met UI talk lobby system
+#### what do you want to get done
+- Everything into one branch to prototype
+#### whats in my way
+- nothing
+---
+
+### Vraj
+#### What did you get done
+- Doing tutorial level
+#### What do you want to get done
+- Finish the tutorial level
+#### Whats in my way
+- Prototype branch
+---
+
+### Roebuck
+#### What did you get done
+- Help carlo with spawner
+- Talk tristan about file structure
+#### what do you want to get done
+- Help Carlo again about rotation and with Jeff
+#### whats in my way
+- nothing
+---
+
+### Denn Mark
+#### What did you get done
+- Merging waiting lobby
+#### What do you want to get done
+- Plan on finishing on lobby
+#### Whats in my way
+- nothing
+---
+
+### Patty
+> absent
+#### What did you get done
+- 
+#### what do you want to get done
+- 
+#### Whats in my way
+-
+---
+
+### Tony
+#### What did you get done
+- learned about git bash
+#### what do you want to get done
+- look at animation
+#### whats in my way
+- nothing
+---
+
+### Tristin
+#### What did you get done
+- Converted sounds to 16 bit
+#### what do you want to get done
+- get Sound cues by today
+#### whats in my way
+- nothing
+---
+
+### Ted
+#### What did you get done
+- More research on audio programs
+#### What do you want to get done
+- Work on music tracks
+#### Whats in my way
+- nothing
+---
+
+### Nevada
+#### What did you get done
+- Audio assets
+#### What do you want to get done
+- Put in UI branch
+- Take player and connect to UI
+#### Whats in my way
+- nothing
+---
+
+### Omar
+#### What did you get done
+- Added background and buttons to menu
+#### What do you want to get done
+- Waiting on new task
+#### Whats in my way
+- nothing
+---
+
+### Carlo
+#### What did you get done
+- finish half of dragon projectile
+#### What do you want to get done
+- fireball particle effect
+#### Whats in my way
+- nothing
+---
+
+### JP
+> took minutes
+#### What did you get done
+- Created a Host/Join Menu & Server Settings Menu
+#### what do you want to get done
+- Create a Server Browser & Lobby
+#### Whats in my way
+- Something wrong with the current commit in the UI Branch
+---
+
+### Brent
+> absent
+#### What did you get done
+- 
+#### What do you want to get done
+- 
+#### Whats in my way
+- 
+---
+
+### Nedantis
+### What did you get done
+- refactoring with slime and warrior control
+- Merge Josh stuff
+### What do you want to get done
+- refactor the mummy
+### Whats in my way
+- nothing
+---
+
+### Hinnawi
+#### What did you get done
+- finish speed of mimic
+#### what do you want to get done
+- interaction with mimic
+#### whats in my way
+- nothing
+---
+
+### Isaac
+#### What did you get done
+- tweeking with menus
+#### what do you want to get done
+- merge ui into prototype
+#### Whats in my way
+- UI branch having issues
+--- 
+
+### Jeff
+#### What did you get done
+- started boss room
+#### what do you want to get done
+- work the dragon in boss room
+#### whats in my way
+- nothing
+---
+
+### Jason
+#### What did you get done
+- refactored
+### What do you want to get done
+- rework through more things
+### Whats in my way
+- nothing
+---
+
+### Kevin
+> absent
+#### What did you get done
+- 
+#### What do you want to get done
+- 
+#### Whats in my way
+- 
+--- 
+
+### Emilie
+> absent
+#### What did you get done
+- 
+#### What do you want to get done
+- 
+#### Whats in my way
+-
+---
+
+## **Artists** 
+
+### Mark
+#### What did you get done
+- modelling stalagmite and sword
+#### What do you want to get done
+- dagger
+#### Whats in my way
+- nothing
+---
+
+### Katie
+> absent
+#### What did you get done
+- 
+#### What do you want to get done
+- 
+#### Whats in my way
+- 
+--- 
+
+### Dylan
+#### What did you get done
+- fire trap
+#### What do you want to get done
+- start work on other trap
+#### Whats in my way
+- nothing
+---
+
+### Mark D
+>absent
+#### What did you get done
+- 
+#### what do you want to get done
+- 
+#### whats in my way
+- 
+--- 
+
+### Ben G
+#### What did you get done
+- animation on dragons
+#### What do you want to get done
+- finish the dragons
+#### Whats in my way
+- nothing
+--- 
+
+
 ## Tues Sept 26 2017
 
 ## **Developers** 
