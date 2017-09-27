@@ -33,7 +33,8 @@
 - Gas Trap
 - Boulder Trap
 - Barricades
-- Hero Specific Obstacles
+- *Hero Specific Obstacles?*
+
 
 ## Interactions
 - Doors( unlocking, entering, exiting, locked)
