@@ -12,6 +12,8 @@
 ## Controls - Paddy:
 
 ## UI - Nevada:
+*Functioning inGame UI binded and cast properly to player
+*Merge all team HUD's
 
 # Week 2 (Sept 22):
 ## Core - Kevin:
