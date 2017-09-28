@@ -1,3 +1,266 @@
+## Thurs Sept 28 2017
+
+## **Developers** 
+
+### Tin Lun 
+#### What did you get done
+-helped Denmark fix server lobby UI
+#### What do you want to get done
+-get server clients to switch level from lobby
+#### whats in my way
+- nothing
+---
+
+### Maaz
+#### What did you get done
+- waited for merge
+#### what do you want to get done
+- fix broken merge
+#### whats in my way
+- nothing
+---
+
+### Tom
+#### What did you get done
+- met with UI looked over menu
+#### what do you want to get done
+-fix broken branch
+#### whats in my way
+- nothing
+---
+
+### Vraj
+#### What did you get done
+- start tutorial level
+#### What do you want to get done
+-finish tutorial level
+#### Whats in my way
+-nothing
+---
+
+### Roebuck
+#### What did you get done
+- helped carlos and others
+#### what do you want to get done
+- help carlos / fix spawners and chests / help jeff on rooms
+#### whats in my way
+- nothing
+---
+
+### Denn Mark
+#### What did you get done
+- finished merging of steam and local lobbies 
+#### What do you want to get done
+-fix lobby merge
+#### Whats in my way
+-nothing
+---
+
+### Patty
+#### What did you get done
+- was sick and off
+#### what do you want to get done
+- looking for things to do 
+#### Whats in my way
+-needing things to do
+---
+
+### Tristin
+#### What did you get done
+-Transferred SFX to UE4 in an organized folder format
+
+-Converted all sound to proper 16-bit format
+#### what do you want to get done
+-Finish creating all sound cues
+
+-Do the GitHub tutorial 
+#### whats in my way
+-Nothing is in my way
+---
+
+### Ted
+#### What did you get done
+- worked on music
+#### what do you want to get done
+- still working on music, will have track done for tomorrow
+#### whats in my way
+- nothing
+---
+
+### Tony
+#### What did you get done
+- absent
+#### What do you want to get done
+- 
+#### Whats in my way
+- 
+---
+
+### Nevada
+#### What did you get done
+-absent
+#### What do you want to get done
+-
+#### Whats in my way
+- 
+---
+
+### Omar
+#### What did you get done
+-absent
+#### What do you want to get done
+- 
+#### Whats in my way
+-
+---
+
+### Carlo
+#### What did you get done
+- potion message and fireball particle
+#### What do you want to get done
+- work on spawner
+#### Whats in my way
+- nothing
+---
+
+### JP
+#### What did you get done
+- created server browser
+#### what do you want to get done
+- decorate menus for networking
+#### whats in my way
+- UI branches current commit cause crashes to a menu
+---
+
+### Brent
+#### What did you get done
+- made boulder have destructible mesh
+#### What do you want to get done
+- add damage to all traps
+#### Whats in my way
+- nothing
+---
+
+### Nedantis
+### What did you get done
+- finished factoring the mummy, makes it attack, merged into controls
+### What do you want to get done
+- edit some movement speeds for enemies, disable movement on mummy after dead, make skeleton
+### Whats in my way
+- nothing
+---
+
+### Josh
+#### What did you get done
+- absent
+#### what do you want to get done
+- 
+#### whats in my way
+- 
+---
+
+### Hinnawi
+#### What did you get done
+- found videos for mimic to use
+#### what do you want to get done
+- get through last 5 mins of video and get mimic to follow player
+#### whats in my way
+-nothing
+---
+
+### Isaac
+#### What did you get done
+- Help design with animation on dragon
+#### what do you want to get done
+- working on blending
+#### Whats in my way
+-fix UI Branch
+--- 
+
+### Jeff
+#### What did you get done
+- worked on boss room
+#### what do you want to get done
+- add assets to four-way room
+#### whats in my way
+-nothing
+---
+
+### Jason
+#### What did you get done
+-made place holder for sword and bow, re parent archer, re parented some enemies, created some base classes for damage, added to TDD for damage, removed c++ file causing conflicts
+### What do you want to get done
+- get chest to work, doors intractable, get a demo out
+### Whats in my way
+- figure out how to overcome packaging error
+---
+
+### Kevin
+#### What did you get done
+- nothing was sick
+#### What do you want to get done
+- fix UI branch issue, help others
+#### Whats in my way
+- nothing
+--- 
+
+### Emilie
+#### What did you get done
+- absent
+#### What do you want to get done
+- 
+#### Whats in my way
+-
+---
+
+## **Artists** 
+
+### Mark
+#### What did you get done
+- submitted all stuff to Carlo for scaling
+#### What do you want to get done
+- create dagger
+#### Whats in my way
+- nothing
+---
+
+### Katie
+#### What did you get done
+- absent
+#### What do you want to get done
+- 
+#### Whats in my way
+- 
+--- 
+
+### Dylan
+#### What did you get done
+- absent
+#### What do you want to get done
+- 
+#### Whats in my way
+- 
+---
+
+### Mark D
+#### What did you get done
+- gave all assets to Jeff
+#### what do you want to get done
+- work on floor design
+#### whats in my way
+- nothing
+--- 
+
+### Ben G
+#### What did you get done
+- more animations
+#### What do you want to get done
+- get animations for chest
+#### Whats in my way
+- nothing
+--- 
+
+
 ## Wed Sept 27 2017
 
 ## **Developers** 
