@@ -8,19 +8,24 @@ Set up source control in your unreal editor.
 * add git (its in beta) as a source control.
 * Double check it is the correct repository.
 
-## Actors that need to be able to take damage
-Controls have setup a damage interface that will handle damage dealt to/by actors.
-To set your actor up to work through this interface you are required to do the following:
-* Open up the actor you want to deal/take damage
-* At the top go to class settings
-* On the right set the parent class to base actor (this ensures it has health and can take the damage interface)
-* Below that add a new interface
-* Search for 'damageinterface' and add it
-* now you can create a custom event('TakeDamage') with input of type float('damage')
-* From the executable type 'Affect health' and place that node
-* plug damage into delta and you are done
+## Things that need to be able to take damage
+### Character
+1. All characters derive from a base character class that can take damage and will flash red upon taking damage.
+2. All friendly characters derive from (1) above but have inputs and ally AI added.
+3. All individual classes derive from (2) above but have individual meshes/animations and attacks.
+4. All enemy characters derive from (1) above but have only enemy AI.
+5. All individual enemies derive from (4) above but have individual meshes/animations and attacks.
 
-'Affect health' basically decrements health by the damage inputted, sets it and also sets the 'isAlive' Boolean in the parent class.
+Damaging a character done by casting to the type of character you want to damage, friendly? Cast to (2). Enemy? Cast to (4). Avoid casting to (1), (3) and (5). (1) is too generic, enemies hitting enemies, allies hitting allies. (3) and (5) are too strict and will require multiple casts.
+
+### Actor
+1. Two types of base actors exist so far: Interact-able and Damageable.
+2. Spawners for instance we want to destroy so they would be damageable.
+3. Doors for instance would be interact-able so they would inherit from the interact-able actor.
+
+The player will store a reference to a interact-able actor when nearby to it (event overlap), and remove said reference when moving too far away (end overlap). If player presses interact while the reference is not null, it will call that objects "Activate" event. This event can be overridden by any actor inheriting from the base interact-able actor.
+
+Note: both actors and characters that can be damaged automatically call an event "Death" when their health reaches zero. This event is empty by default but can be overridden by different classes based on their needs for example: Slimes override it to split into two, skeletons would flop over and disappear. _(possibly put a default at some stage depending on how the deaths between actors and various characters differ)_
 
 ## Polymorphism and File structure
 ### Parents and children
