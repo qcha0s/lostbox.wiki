@@ -6,7 +6,8 @@
 ## Networking - Tin:
 
 ## Sound - Ted:
-
+- Sound Queues/UI sounds  done
+- one or two music tracks done
 ## Story - Emilie:
 
 ## Controls - Paddy:
