@@ -1,3 +1,207 @@
+## Friday September 29 2017
+
+## **Developers**
+
+### Tin Lun 
+#### What did you get done
+- Clients can join host while host is in game
+#### What do you want to get done
+- Make sure networking works in prototype branch
+- UI fixes
+#### whats in my way
+- Nothing
+---
+### Tom 
+#### What did you get done
+- Fixed networking branch
+#### What do you want to get done
+- Fix networking bugs in Prototype
+#### whats in my way
+- Nothing
+---
+### Vraj
+#### What did you get done
+- Tutorial level halfway done
+#### What do you want to get done
+- Tutorial level
+#### whats in my way
+- Nothing
+---
+### Stephen
+#### What did you get done
+- Helped Carlo with chests and spawners
+- Fixed procedural generation of chests
+#### What do you want to get done
+- Help Jason
+#### whats in my way
+- Nothing
+---
+### Paddy
+#### What did you get done
+- Smoothing out animations, pushed to Paddy's branch
+#### What do you want to get done
+- Tweaking animations
+#### whats in my way
+- Nothing
+---
+### Tristan
+#### What did you get done
+- Finished sounds cues
+#### What do you want to get done
+- Changing chest sounds so they're consistent
+#### whats in my way
+- Nothing
+---
+### Omar
+#### What did you get done
+- Win screen assigned
+#### What do you want to get done
+- Win screen
+- Merge with prototype
+#### whats in my way
+- Nothing
+---
+### Ted
+#### What did you get done
+- Some music
+#### What do you want to get done
+- Music: menu, lobby track
+#### whats in my way
+- Nothing
+---
+### Carlo
+#### What did you get done
+- Spawner fixed
+#### What do you want to get done
+- Tweak spawner
+#### whats in my way
+- Nothing
+---
+### JP
+#### What did you get done
+- Finished decorating multiplayer menus
+#### What do you want to get done
+- Make changes to in game pause menu
+#### whats in my way
+- Nothing
+---
+### Kevin
+#### What did you get done
+- Trimmed down errors to 56
+#### What do you want to get done
+- Eliminate all packaging errors
+#### whats in my way
+- More errors caused by error fixes, prototype updates
+---
+### Michael Nedantsis
+#### What did you get done
+- Refactored zombie
+- Created slime death particle effect
+#### What do you want to get done
+- Skeleton animations and attaching AI
+#### whats in my way
+- Nothing
+---
+### Michael Hinnawi
+#### What did you get done
+- Chest are interactable
+#### What do you want to get done
+- Looking to help others
+#### whats in my way
+- Nothing
+---
+### Isaac
+#### What did you get done
+- Found solution for UI branch
+- Looked into animation refactoring
+#### What do you want to get done
+- Merge UI into prototyping
+- Dragon animations
+#### whats in my way
+- Nothing
+---
+### Jeff
+#### What did you get done
+- Decorated walls in rooms
+- Gave Brent arrow trap art
+#### What do you want to get done
+- Finish up skeleton boss room
+#### whats in my way
+- Nothing
+---
+### Jason
+#### What did you get done
+- Helped sort out interactive doors
+- Updated TDD to explain how to use doors
+- Helped with mimic, mummy
+- Fixed wizard spell animation
+- Players now have lives
+#### What do you want to get done
+- Errors in prototyping fixed
+#### whats in my way
+- Nothing
+---
+### Maaz
+#### What did you get done
+- Merged individual branches
+- Got chat working
+#### What do you want to get done
+- Fix prototype
+- Look for anything to change in networking
+#### whats in my way
+- Nothing
+---
+### Denn Mark
+#### What did you get done
+- Got the travel to a different map of the host and bringing clients along while in the session working.
+#### What do you want to get done
+- Polish more stuff in networking.
+#### whats in my way
+- Nothing
+---
+### Brent
+#### What did you get done
+- Added multiple projectile points to the arrow trap so it will shoot 11 arrows. 
+- Added the damage function call and casted it to the base_playercharacter. 
+#### What do you want to get done
+- Push the work that I finished and keep adjusting the traps.
+#### whats in my way
+- Cat
+---
+### Josh
+#### What did you get done
+- Nothing
+#### What do you want to get done
+- Fix project issues
+#### whats in my way
+- Nothing
+---
+## **Artists** 
+### Ben
+#### What did you get done
+- Made dragon animation stay in place
+#### What do you want to get done
+- Animate chest and mimic
+#### whats in my way
+- 3DS Max crashing
+---
+### Mark D
+#### What did you get done
+- Finished floor traps
+#### What do you want to get done
+- Work on boulder trap
+#### whats in my way
+- Nothing
+---
+### Mark
+#### What did you get done
+- Modelled pickups
+#### What do you want to get done
+- Rescale pickups
+#### whats in my way
+- Nothing
+---
+
 ## Thurs Sept 28 2017
 
 ## **Developers** 
@@ -3273,5 +3477,3 @@ main menu design
 #### Whats in my way
 - 
 --- 
-
-
