@@ -21,11 +21,27 @@ Damaging a character done by casting to the type of character you want to damage
 ### Actor
 1. Two types of base actors exist so far: Interact-able and Damageable.
 2. Spawners for instance we want to destroy so they would be damageable.
-3. Doors for instance would be interact-able so they would inherit from the interact-able actor.
 
 The player will store a reference to a interact-able actor when nearby to it (event overlap), and remove said reference when moving too far away (end overlap). If player presses interact while the reference is not null, it will call that objects "Activate" event. This event can be overridden by any actor inheriting from the base interact-able actor.
 
 Note: both actors and characters that can be damaged automatically call an event "Death" when their health reaches zero. This event is empty by default but can be overridden by different classes based on their needs for example: Slimes override it to split into two, skeletons would flop over and disappear. _(possibly put a default at some stage depending on how the deaths between actors and various characters differ)_
+
+## Character's interact input
+As stated previously if an actor needs to communicate with the player to do something then the actor needs to inherit from the interact-able base actor class.
+
+### How Do
+Basically the base class has an event called Activate. This event will be overridden based on what you would like to happen when the player presses the interact key. For example the door blueprint that has the Activate event will check if the door is locked, if not, open, if it is locked then it will check if the player has the key, if not nothing will happen, if yes then the door will open. This is all in the Activate function in the door blueprint. 
+
+Note that it is not called within the door blueprint. This means that something else needs to have access to the door blueprint to call Activate, yes? Kinda, it needs access to its parent which is the interact-able base actor. So why access interact-able actor instead of just getting my door? Well many things can inherit from the base actor and so we would only ever have to deal with 1 interact-able type object.
+
+### TLDR
+* Set parent class to interact-able base actor
+* Override custom event "Activate" to do what you want in your blueprint
+* Create collision around your blueprint actor
+* If player overlaps with ^ add self to player's intractable object reference (variable within player)
+* If player ends overlap with ^ set player's intractable object to null (set it with no input)
+
+That's it! The player is already set up to check whether its intractable object reference is null or not, if not null, it accesses and calls that object's "Activate" event.
 
 ## Polymorphism and File structure
 ### Parents and children
