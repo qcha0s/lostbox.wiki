@@ -86,3 +86,51 @@ We should be doing polymorphism in everything. It is silly to cast more than onc
          * (friendly and enemy variations)
 
 There are probably more that can be simplified but I think you get the idea. If unsure how to create children off of a parent or attach a new parent to existing children either ask someone or research it.
+
+## UI Heirarcy
+
+### OnStartup:
+Level: MainMenu
+HUD: MainMenu_HUD
+* starts main menu with options for Solo, Co-op, Options, Credits, Exit
+* Solo begins a level for character select for a single player
+* Co-op goes to multiplayer level for lobby/Character select
+* Options goes to option select widget
+* Credits goes to a screen roll of all who helped create and co-ordinate
+* Exit self-explanitory
+* Options select contains route buttons for video(resolution), and sound with a back button at the bottom
+* Video is the res_menu widget that contains options for resolution at 1920x1080, 1280x720, 640x480
+* Sound is the Volume_Option widget that contains sliders to adjust the volmue of different sound layers including Master, Music, SFX
+* All option widgets contain back buttons to the previously inhabited widget
+
+### Co-op/solo select
+Level: CharacterSelect
+HUD: CharacterSelectHUD
+* activates coop widget after Co-op is selected
+* player is granted the choice between host or join as well as a name to be entered 
+* upon choosing join; the player will find a game to join and just pick a class since a race is already selected
+* player will then wait in the lobby widget until all party members are ready and the game is started by the host
+* when host is selected the player will pick a race in one widget ,and a class in the other
+* player is forced to wait in the lobby widget until all players check ready then is able to click start game
+* solo includes race and character select widget but without the join and lobby widgets
+
+### In Game UI
+Level: (Any instance of the player character)
+HUD: InGameHUD 
+* Starts up upon the start of the main game level
+* displays health bars of player and allies, as well as his/her own skills(?), currency(?), score(?) and minimap
+* pause menu widget can be accessed at any time
+* depletion of health in coop leads to a spectate mode
+* depletion of health in solo leads to a game over screen
+* can go to win condition screen(?)
+* pause menu contains resume, options, exit to main, exit
+* resume self-explanitory
+* options leads to option select widget
+* exit to main leads to main menu widget
+* exit terminates the game entirely
+Please linch mob Claydel on slack incase I forgot/missed anything or simply have further questions about the UI
+
+
+
+
+
