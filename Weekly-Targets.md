@@ -2,6 +2,20 @@
 ## Core - Kevin:
 * Weekly Build 3
 ## Design Mechanics - Jeff:
+ - Boss Rooms
+  - Dragon
+    - A generic Boss fight.
+    - Bring his Hp down while staying alive
+  - Skeleton
+    - Horde Boss Fight
+    - Kill all the monsters to bring the Wall protecting the Boss Down
+    - Hit him while the wall is down
+  - Mummy
+    - Escape Boss Fight
+    - A hallway filled with traps
+    - The Boss Chases you and Deal a lot of Damage
+  - Tutorial Room
+ 
 
 ## Networking - Tin:
 
