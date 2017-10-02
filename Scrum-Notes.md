@@ -1,3 +1,227 @@
+## Monday october 2 2017
+
+## **Developers**
+
+### Tin Lun 
+#### What did you get done
+- trying to work on lobby
+#### What do you want to get done
+- fix menu disappearing after changing level
+- 
+#### whats in my way
+- Nothing
+---
+### Tom 
+#### What did you get done
+- trying to fix spawn
+#### What do you want to get done
+- - meet with audio to see what they need
+-work on getting lobby stuff merged
+#### whats in my way
+- Nothing
+---
+### Vraj
+#### What did you get done
+- finished tutorial level
+#### What do you want to get done
+- warp the level stuff up
+#### whats in my way
+- Nothing
+---
+### Stephen
+#### What did you get done
+- Help Jeff get room done
+#### What do you want to get done
+- talk to Jeff and see if anyone else needs help
+#### whats in my way
+- Nothing
+---
+### Paddy
+#### What did you get done
+- Smoothing out animations, pushed to Paddy's branch
+#### What do you want to get done
+- Tweaking animations
+#### whats in my way
+- Nothing
+---
+### Tristan
+#### What did you get done
+- Finished sounds cues
+#### What do you want to get done
+- Changing chest sounds so they're consistent
+#### whats in my way
+- Nothing
+---
+### Omar
+#### What did you get done
+- Win screen assigned
+#### What do you want to get done
+- Win screen
+- Merge with prototype
+#### whats in my way
+- Nothing
+---
+### Ted
+#### What did you get done
+- Some music
+#### What do you want to get done
+- Music: menu, lobby track
+#### whats in my way
+- Nothing
+---
+###Tony
+#### What did you get done
+- help with animations
+#### What do you want to get done
+- help with sound ques
+#### whats in my way
+- Nothing
+---
+##Ted
+#### What did you get done
+- working on music making it longer and better
+#### What do you want to get done
+- working on music more
+#### whats in my way
+- Nothing
+--- 
+### Carlo
+#### What did you get done
+- made player able to make chest interactable
+#### What do you want to get done
+- ask Jeff what needs to be done
+#### whats in my way
+- Nothing
+---
+### JP
+#### What did you get done
+- redo menus
+#### What do you want to get done
+- add animations to menus
+#### whats in my way
+- Nothing
+---
+###brend
+#### What did you get done
+- push work on my branch
+#### What do you want to get done
+- work on some effects
+#### whats in my way
+- Nothing
+---
+### Kevin
+#### What did you get done
+- not here
+#### What do you want to get done
+- 
+#### whats in my way
+- 
+---
+### Michael Nedantsis
+#### What did you get done
+- 
+- Created slime death particle effect
+#### What do you want to get done
+- Skeleton animations and attaching AI
+#### whats in my way
+- Nothing
+---
+###Josh
+#### What did you get done
+- project issues
+#### What do you want to get done
+- Make controls folder look better
+#### whats in my way
+- Nothing
+---
+### Michael Hinnawi
+#### What did you get done
+- talked to Ben
+#### What do you want to get done
+- work on mimic animations
+#### whats in my way
+- Nothing
+---
+### Isaac
+#### What did you get done
+- working on dragon animations
+#### What do you want to get done
+- working with networking
+#### whats in my way
+- Nothing
+---
+### Jeff
+#### What did you get done
+- finished boss room
+#### What do you want to get done
+- kept working on mummy boss room
+#### whats in my way
+- Nothing
+---
+### Jason
+#### What did you get done
+- worked on players and enemies
+#### What do you want to get done
+- merge some stuff
+- pull people off some stuff to work on juice
+-fixing playing problems 
+#### whats in my way
+- Nothing
+---
+### Maaz
+#### What did you get done
+- Merged individual branches
+- Got chat working
+#### What do you want to get done
+- Fix prototype
+- Look for anything to change in networking
+#### whats in my way
+- Nothing
+---
+### Denn Mark
+#### What did you get done
+- Got the travel to a different map of the host and bringing clients along while in the session working.
+#### What do you want to get done
+- Polish more stuff in networking.
+#### whats in my way
+- Nothing
+---
+
+## **Artists** 
+### Ben
+#### What did you get done
+- animated chest and mimic
+#### What do you want to get done
+- chilling
+#### whats in my way
+- 3DS Max crashing
+---
+###dylyn
+### Mark D
+#### What did you get done
+- made three traps
+#### What do you want to get done
+- working on more traps
+#### whats in my way
+- Nothing
+---
+### Mark
+#### What did you get done
+- finished molding pickups
+#### What do you want to get done
+- add spark to fpx
+#### whats in my way
+- Nothing
+---
+katie
+#### What did you get done
+- made splash screeen
+#### What do you want to get done
+- do voice acting
+#### whats in my way
+- Nothing
+---
+
 ## Friday September 29 2017
 
 ## **Developers**
