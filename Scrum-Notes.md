@@ -119,10 +119,9 @@
 ---
 ### Michael Nedantsis
 #### What did you get done
-- 
-- Created slime death particle effect
+- worked on skeleton animation
 #### What do you want to get done
-- Skeleton animations and attaching AI
+- do dragon functionally
 #### whats in my way
 - Nothing
 ---
