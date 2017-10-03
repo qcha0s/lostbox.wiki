@@ -1,3 +1,229 @@
+## **Developers**
+## Monday october 3 2017
+
+## **Developers**
+
+### Tin Lun 
+#### What did you get done
+- testing networking. the clan doesnt load. sometimes works
+#### What do you want to get done
+- keeping working in testing network
+- 
+#### whats in my way
+- nothing
+
+## Maaz
+#### What did you get done
+- testing why networking is broken. try to help hud team
+#### What do you want to get done
+- hud 
+- showing the palyers show up
+#### whats in my way
+- nothing
+---
+### Tom 
+#### What did you get done
+- spoke with audio for newtwork. everybody can join. if widget is destroyed doesnt work.
+#### What do you want to get done
+- get a destroy function going
+- 
+#### whats in my way
+- nothing
+---
+### Vraj
+#### What did you get done
+- finsihed up all the  for level.
+#### What do you want to get done
+- 
+#### whats in my way
+- nothing
+---
+### Stephen
+#### What did you get done
+- fixed all exits. sqawn mummy into world
+#### What do you want to get done
+-
+#### whats in my way
+- nothing
+---
+### Paddy
+#### What did you get done
+- 
+#### What do you want to get done
+- 
+#### whats in my way
+- 
+---
+### Tristan
+#### What did you get done
+- talked with issac for ui. all sounds for ui. 
+#### What do you want to get done
+- revised sounds. spoke witrh brent
+#### whats in my way
+- nothinh
+---
+### Omar
+#### What did you get done
+- worked on menu
+#### What do you want to get done
+- talk to newtworking 
+- needs to talk to jp
+#### whats in my way
+- nothinh
+---
+### Ted
+#### What did you get done
+- finised extended 
+#### What do you want to get done
+- working on background music
+#### whats in my way
+- nothing
+---
+###Tony
+#### What did you get done
+- 
+#### What do you want to get done
+- 
+#### whats in my way
+- 
+---
+--- 
+### Carlo
+#### What did you get done
+- sqawn 
+#### What do you want to get done
+- sqawen for mummy
+#### whats in my way
+- nothing
+---
+### JP
+#### What did you get done
+- created wiedget for controls
+#### What do you want to get done
+- amimated some of menus
+#### whats in my way
+- nothinh
+---
+###brend
+#### What did you get done
+- worked on posion, have arrow asset.  
+#### What do you want to get done
+- working on amiation for posion effect.
+#### whats in my way
+- nothing
+---
+### Kevin
+#### What did you get done
+- did protype with 
+#### What do you want to get done
+- look at risk stuff
+#### whats in my way
+- nothing
+---
+### Michael Nedantsis
+#### What did you get done
+- worked on dragaon fuctions. dragon shoots fireballs. jumping
+#### What do you want to get done
+-  finised the dragon off. 
+#### whats in my way
+- nothing
+---
+###Josh
+#### What did you get done
+- cleaned the controls folder. i created 4 ai working. malee ai works
+#### What do you want to get done
+- 
+#### whats in my way
+- nothing. 
+---
+### Michael Hinnawi
+#### What did you get done
+- 
+#### What do you want to get done
+- 
+#### whats in my way
+- 
+---
+### Isaac
+#### What did you get done
+- handed off dragaon amitions to michael. 
+#### What do you want to get done
+- end game ui to finish. work on ui networking
+#### whats in my way
+- nothing
+---
+### Jeff
+#### What did you get done
+- finished dragon boss room
+#### What do you want to get done
+- get a hold of the dragon. finished up dragon room
+#### whats in my way
+- dragaon
+---
+### Jason
+#### What did you get done
+- tweek players. tweek emeines. fixed up packing.
+#### What do you want to get done
+- more sounds.
+- correct weapons for all chracter
+-
+#### whats in my way
+- nothing 
+---
+
+---
+### Denn Mark
+#### What did you get done
+- work on bug in networking
+#### What do you want to get done
+- bug in way
+#### whats in my way
+- networking issues
+---
+
+### emille
+#### What did you get done
+-havent done anything.
+#### What do you want to get done
+- working on audio. 
+#### whats in my way
+- nothing
+---
+
+## **Artists** 
+### Ben
+#### What did you get done
+- exported chest and mimic to work
+#### What do you want to get done
+- unreal
+#### whats in my way
+-
+---
+###dylyn
+### Mark D
+#### What did you get done
+- bolider trap
+#### What do you want to get done
+- working on folder. where posion trap
+#### whats in my way
+- nothing
+---
+### Mark
+#### What did you get done
+- gave all the assets to jason
+#### What do you want to get done
+- help with other art work to be done
+#### whats in my way
+- nothing
+---
+katie
+#### What did you get done
+- finsihed the professor model and animation. finsihed up turital diaog
+#### What do you want to get done
+- finish up aduio
+#### whats in my way
+- nothing
+---
 ## Monday october 2 2017
 
 ## **Developers**
