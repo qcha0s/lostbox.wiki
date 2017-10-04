@@ -1,4 +1,252 @@
 ## **Developers**
+## Monday October 4 2017
+
+## **Developers**
+
+### Tin Lun 
+#### What did you get done
+- testing lobby clears lobby ui
+-talked to carlo about replication
+
+#### What do you want to get done
+- get stuff spawning
+- 
+#### whats in my way
+- nothing
+
+### Tom
+#### What did you get done
+- testing players join
+-glitches fixed
+
+
+#### What do you want to get done
+- menus in
+- networking stuff
+-destroy function
+-fix bugs
+#### whats in my way
+- nothing
+
+### Raj
+#### What did you get done
+- spawn slimes
+-glitches fi
+
+
+#### What do you want to get done
+
+-fix bugs
+#### whats in my way
+- nothing
+
+### Steven
+#### What did you get done
+- fixed generation
+
+#### What do you want to get done
+-fix specific levels
+#### whats in my way
+- nothing
+
+### Carlo
+#### What did you get done
+- fixed mummy
+
+#### What do you want to get done
+-fix more mummy
+#### whats in my way
+- nothing
+
+### Denmark
+#### What did you get done
+- fixed lobby
+-fixed some spawns
+
+#### What do you want to get done
+-need shooting animations
+#### whats in my way
+- nothing
+
+### Tony 
+#### What did you get done
+- nothing
+
+#### What do you want to get done
+-resolve merge conflicts and help
+#### whats in my way
+
+### Tristan
+#### What did you get done
+- figure out continuation settings
+-
+
+#### What do you want to get done
+-scaling sounds to fit objects
+-proper sound file formats
+#### whats in my way
+- nothing
+
+### Ted
+#### What did you get done
+- voice linesdone
+-got lots of sounds
+
+
+#### What do you want to get done
+-get done boss battle
+#### whats in my way
+- nothing
+
+### Omar
+#### What did you get done
+- splash screen
+-loading screen
+-animations
+
+#### What do you want to get done
+-talk to networking
+#### whats in my way
+- nothing
+
+### JP
+#### What did you get done
+- tweaked menus
+-animations
+
+
+#### What do you want to get done
+-volume animations
+#### whats in my way
+- nothing
+
+### Kevin
+#### What did you get done
+- helped with poision and portrait
+
+#### What do you want to get done
+-hrelping moer people
+#### whats in my way
+- nothing
+
+### Brent
+#### What did you get done
+- poison cloud
+-spike trap functionality
+-made it replicate
+
+#### What do you want to get done
+-juice!!!!
+#### whats in my way
+- nothing
+
+### Josh
+#### What did you get done
+- ai uses attack animation
+
+#### What do you want to get done
+-fix warrior
+#### whats in my way
+- nothing
+
+### Mike N.
+#### What did you get done
+- finished dragon
+-fixed version files
+-sparkle effect for dragon walking
+
+#### What do you want to get done
+-ask core for stuff to do
+#### whats in my way
+- nothing
+
+### Jeff
+#### What did you get done
+- put tags on different objects
+- fixed boss rooms
+
+#### What do you want to get done
+-get dragon room fixed
+-get trap rotating
+#### whats in my way
+- nothing
+
+### Jason
+#### What did you get done
+- tweaked dragon
+-merged networking and mechanics
+-replaced assets of weapons with good ones
+-added sounds for bosses
+
+#### What do you want to get done
+-get game started
+-plays levels and bosses
+#### whats in my way
+- nothing
+
+### Emily
+#### What did you get done
+- finished recording voice acting
+- helped voice acting
+
+
+#### What do you want to get done
+-find missing art
+#### whats in my way
+- nothing
+
+### Mark D.
+#### What did you get done
+-wasnt here
+-finished boulder
+
+#### What do you want to get done
+-finish ceiling
+#### whats in my way
+- nothing
+
+### Mark
+#### What did you get done
+- win screen
+
+#### What do you want to get done
+-help artists
+#### whats in my way
+- nothing
+
+### Katie
+#### What did you get done
+- seperated weapons
+-started the lost box
+
+#### What do you want to get done
+-get box finished
+#### whats in my way
+- kraft dinner
+
+### Ben
+#### What did you get done
+- loss screen dragon icon
+
+#### What do you want to get done
+-help artists
+#### whats in my way
+- nothing
+
+### Isaac
+#### What did you get done
+- got health bars and character icons in to in game ui
+-got character portraits in(thanks kevin)
+
+#### What do you want to get done
+-going to get stuff connected
+-key collecting
+-boss health and pic
+
+#### whats in my way
+- nothing
+
+## **Developers**
 ## Monday october 3 2017
 
 ## **Developers**
