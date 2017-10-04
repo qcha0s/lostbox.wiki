@@ -252,6 +252,10 @@ Dragons are considered boss monsters, they will have high damage close ranged at
 * Speed : N.A
 * Melee claw/tail attack
 * Ranged flame attack
+  - Triple Spread FireBall
+    - Shoots a Large fireball that'll destroy itself but shoot 3 smaller fireball afterwards
+  - Sunflower
+    - Shoots a Bigger Fireball than "Triple-Spread" but stays and shots small Fireball in all 8 directions 3 times
 
 # Multiplayer & Bonus Materials
 There will be co-op multiplayer for up to 4 players.
