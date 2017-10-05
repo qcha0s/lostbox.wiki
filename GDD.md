@@ -214,3 +214,11 @@ There will be co-op multiplayer for up to 4 players.
 _competitive PVP mode being considered_
 
 # Monetization
+
+# Mechanics Pulled
+* Boss Room 3
+* Barricades
+* Player Specific Obstacles
+* Rogue-Dagger
+* Currency
+* PVP
