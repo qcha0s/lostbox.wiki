@@ -13,7 +13,6 @@
 - Mouse Over Buttons/Menu Selection Sound
 - Button Click 
 - Back Button Click 
-- Chat Typing Sound 
 
 
 ## Foley
@@ -25,6 +24,7 @@
 
 
 ## Hazards
+
 - Spike(s) Trap
 - Arrow Trap
 - Flame Trap
@@ -33,10 +33,10 @@
 - Gas Trap
 - Boulder Trap
 - Barricades
-- *Hero Specific Obstacles?*
 
 
 ## Interactions
+
 - Doors( unlocking, entering, exiting, locked)
 - Chests
 - Shop Keeper
