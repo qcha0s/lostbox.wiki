@@ -17,9 +17,9 @@ The Lost Box will be rated T for Teen ![T for teen](http://simscommunity.info/wp
 * Mobile - TBA
 
 ## Logo
-![Logo](https://files.slack.com/files-tmb/T053Q2MUM-F7B50NX1P-3216e0d5a1/logo_360.png)
+![Logo](https://imgur.com/CTsR3s1)
 
-# Game Outline
+## Game Outline
 Pass exam, don't die, kill baddies... not in that order.
 
 ## Story Summary
@@ -114,6 +114,12 @@ Cut-scenes may be used at the following parts in the game to draw in player atte
 * Boss fight.
 
 # Gameplay Mechanics
+## Potions
+There will be three different types of potions
+* Health Potion - Heals 30% of HP
+* Speed Potion - Boosts speed by 10% for 10 seconds
+* Power Potion - Boosts damage by 20% for 10 seconds
+
 ## Spawner
 The Spawner will be a versatile object, at some points it will be destructible, at other points not. It will provide a general stream of enemies to keep players busy, but can also be used to spawn huge mobs to attempt to overcome and challenge the players.
 
