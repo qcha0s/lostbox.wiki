@@ -1,6 +1,6 @@
-# The Lost Box _(working title)_
+# The Lost Box
 
-_3D top down hack and slash dungeon crawler with LAN co-op._
+_3D top down hack and slash dungeon crawler with LAN and Networking co-op._
 
 ## Target Platform
 We will be releasing for PC. Console, mobile and other OS ports pending.
@@ -17,12 +17,13 @@ The Lost Box will be rated T for Teen ![T for teen](http://simscommunity.info/wp
 * Mobile - TBA
 
 ## Logo
+![Logo](https://files.slack.com/files-tmb/T053Q2MUM-F7B50NX1P-3216e0d5a1/logo_360.png)
 
 # Game Outline
 Pass exam, don't die, kill baddies... not in that order.
 
 ## Story Summary
-It is the day of the final exam and three teams are starting their journey to find their professors ‘lost box’ and return it to him in the hopes of earning their adventuring licence. A licence you need to adventure professionally. Failing the test means becoming a monster, the nemesis of the adventurer. Students get three chances to pass the exam, if they fail, it’s game over. Team up in groups of four, use teamwork to navigate through a dungeon maze, battling monsters, finding treasure, and solve small puzzles! Play as one of four hero characters, each with their own abilities and classes! (Play as one of twelve unique characters from one of three teams. The heroes, the zombies, and the skeletons.) _Zombie and Skeleton characters are conceptual at this stage._
+It is the day of the final exam and three teams are starting their journey to find their professors ‘lost box’ and return it to him in the hopes of earning their adventuring licence. A licence you need to adventure professionally. Failing the test means becoming a monster, the nemesis of the adventurer. Students get three chances to pass the exam, if they fail, it’s game over. Team up in groups of four, use teamwork to navigate through a dungeon maze, battling monsters and defeating bosses all to find your professor's lost box. Play as one of four hero characters, each with their own unique play style.
 
 ## Game Flow
 Walking along, singing a so --- Ahh --- you are in a hole and fighting monsters. Monsters killed, this was easy (tutorial level). Good thing I had my friends with me (party of four). It was a trap! ahem, test! Time to kill all baddies, make it to the exit of this hellhole. Rinse and repeat and we are outta here. Then we get our licenses to be heroes, provided we open doors that need opening, close chests that aren't chests, drink magic juice to keep healthy, kill anything that looks at us funny and avoid the various traps laid out before us, sounds easy, lets go...
@@ -77,24 +78,6 @@ _She’s everyone’s rival._
 * Angry cupcake. Greens and leathers. 
 * Hiding under her hood. 
 
-## Zombies
-_Loves taking strolls on the beach, spending time with frie -- BRAINZ!_
-* Warrior - Dead-icated Gart.
-* Wizard - Brainfreeze Fred.
-* Rogue - Mindless Mini.
-* Archer - Bullseye Bill.
-
-Player zombies are conceptual at this stage, if/when we get to them here is where we can list subtle differences the may have compared to human and skeleton characters.
-
-## Skeletons
-_Can swap body parts with friends, lost their funny bones_
-* Warrior - Dance Femer Dave
-* Wizard - Bone Appetite Pete
-* Rogue - Funny Bone Suzy
-* Archer - No Body Bill
-
-Player skeletons are conceptual at this stage, if/when we get to them here is where we can list subtle differences the may have compared to human and zombie characters.
-
 # Gameplay
 Basic game play requires you using the four heroes on your team to overcome the trials and reach the exit of the dungeon. Swing swords, shoot arrows, use magic and stab enemies **(weapons of choice?)** to kill and overcome hordes of enemies and bosses. Pick up keys to unlock doors, potions to heal up from mistakes and near death experiences, gold to buy **(PowerUps?)** health potions and even keys. Avoid and overcome traps and obstacles to reach the end of the level and get one step closer to the end of the dungeon and your hero license.
 
@@ -108,11 +91,9 @@ _Press these and stuff should happen_
 * Key-press 'D' - Move right (Horizontal axis +)
 * Key-press 'A' - Move left (Horizontal axis -)
 * Key-press 'E' - Interact (Open doors/chests/shop etc, **Could just be a boolean that other objects check upon trigger**)
-* Key-press 'Q' - Ability (If we get this far, on press activate, then set timer)
-* Key-press 'Esc' - Open menu **Pause menu?** / Quit
+* Key-press 'P' - Open menu **Pause menu?** / Quit
 
 # Game World
-_Maps/Doorways/traps artwork here (just one each for example)_
 The world in which our heroes find themselves is a world of magic and monsters. Being trapped in a dungeon, the ambiance will be that of a dungeon, dark and menacing.
 The way the dungeon will be generated will be procedural, with a number of rooms available:
 * Rooms with more than one entrance/exit (more than 2 doors).
@@ -144,12 +125,7 @@ Three types of traps in the game:
 
 * Reset-able continuous damage traps
 * * Flame Trap.
-* * Swinging axes.
 * * Gas trap.
-
-* Obstacles
-* * Barricades.
-* * Hero Specific obstacles.
 
 ### Spikes
 * High damage.
@@ -178,15 +154,6 @@ Darker color once it has fired.
 Burns all on top of it (damage ticks a few times every second)
 No activation sound, flames start immediately.
 Turn on a point light when flames start for ambiance.
-### Swinging Axes
-* Low damage.
-* Continuous swinging.
-* Not destructible.
-* Avoidable.
-
-Damages all that it hits, passes through and continues to swing.
-No activation sound, continuous.
-Play swinging sound to indicate to player that there are swinging axes nearby (will need attenuation).
 ### Gas Trap
 * Low damage.
 * Can be re-activated.
@@ -196,24 +163,9 @@ Play swinging sound to indicate to player that there are swinging axes nearby (w
 Causes a damage over time affliction that will damage players even after they move off of trap.
 Plays activation sound, short timer before damage.
 Turn on a point light when flames start for ambiance.
-### Barricades
-* No damage (hindrance).
-* Single use.
-* Destructible.
-* Not avoidable.
-
-Players will have to attack and destroy the barricade to continue, forces them to deal with any enemies that may be streaming in.
-Make use of destructible mesh physics.
-### Hero specific obstacles
-* No damage (hindrance).
-* Single use.
-* Destructible by specific hero class.
-* Avoidable.
-
-Certain obstacles will only be removable by certain classes, if the class is not present (dead), then the remaining players can make a longer way around the obstacle.
 
 # Enemies
-There will be several dungeon monsters namely, skeletons, zombies, mimics, slimes and dragons.
+There will be several dungeon monsters namely, skeletons, mummies, mimics, slimes and dragons.
 
 ## Skeleton
 Skeletons will be a part of the generic monster group. They attack in big groups and are faster than the zombies. Versatile with their weaponry.
@@ -223,7 +175,7 @@ Skeletons will be a part of the generic monster group. They attack in big groups
 * Melee weapon attack
 * Ranged weapon attack
 
-## Zombie
+## Mummy
 Zombies are healthier than skeletons at a slight cost of speed. Like the skeletons, they attack in groups. Like skeletons, they are versatile with their weaponry.
 * Health : Moderate/Low
 * Damage : Moderate/Low
