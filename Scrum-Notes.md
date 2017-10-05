@@ -1,4 +1,256 @@
 ## **Developers**
+## Monday October 5 2017
+
+## **Developers**
+
+### Tin Lun 
+#### What did you get done
+- got player controller spawn
+- make mark edit game instance
+
+#### What do you want to get done
+- make player pick class
+
+#### whats in my way
+- nothing
+
+### Tom
+#### What did you get done
+- nothing
+
+
+#### What do you want to get done
+- Replicate
+#### whats in my way
+- nothing
+
+### Raj
+#### What did you get done
+- Finish up Tutorial Level
+
+
+#### What do you want to get done
+
+- GDD
+#### whats in my way
+- nothing
+
+### Steven
+#### What did you get done
+- Help people
+
+#### What do you want to get done
+- Put everything in Rooms
+#### whats in my way
+- nothing
+
+### Carlo
+#### What did you get done
+- add potion
+
+#### What do you want to get done
+-fix potion
+#### whats in my way
+- nothing
+
+### Denmark
+#### What did you get done
+- fixed lobby
+-fixed some spawns
+
+#### What do you want to get done
+-need shooting animations
+#### whats in my way
+- nothing
+
+### Tony 
+#### What did you get done
+- merge conflict Resolve
+
+#### What do you want to get done
+- git stuff
+#### whats in my way
+
+### Tristan
+#### What did you get done
+- attenuation 
+
+#### What do you want to get done
+ - Attenuation all sounds
+#### whats in my way
+- nothing
+
+### Ted
+#### What did you get done
+- finish all tracks
+
+#### What do you want to get done
+- edit sounds
+#### whats in my way
+- nothing
+
+### Omar
+#### What did you get done
+- Character Creation
+
+#### What do you want to get done
+- Solo player Creation
+- beg for Asset
+#### whats in my way
+- nothing
+
+### JP
+#### What did you get done
+- Rework UI
+
+#### What do you want to get done
+- Buttons in MainMenu
+- Continue to Volume
+#### whats in my way
+- nothing
+
+### Kevin
+#### What did you get done
+- Git Stuff
+- Merge 
+- Make Traps Work
+
+#### What do you want to get done
+- Fix Melee AI
+#### whats in my way
+- nothing
+
+### Brent
+#### What did you get done
+- working on juice
+- Rotate Traps
+- add sounds
+
+#### What do you want to get done
+- fix poison trap
+- and fire
+- Juice
+#### whats in my way
+- nothing
+
+### Josh
+#### What did you get done
+- fix Ai 
+- Merge with Prototype
+
+#### What do you want to get done
+-fix bug
+#### whats in my way
+- nothing
+
+### Mike N.
+#### What did you get done
+- Dust Particle
+- Polish Dust 
+
+#### What do you want to get done
+-ask core for stuff to do
+#### whats in my way
+- nothing
+
+### Mike. H
+####What did you get done
+- Finish Mimic?
+####What do you want to get Done
+- take Damage
+####What's getting in your way
+- Nothing
+
+### Isaac
+#### What did you get done
+- In-gameUI add Key icon
+- Connect Widget
+#### What do you want to get done
+- Polish UI
+
+#### whats in my way
+- nothing
+
+### Jeff
+#### What did you get done
+- Polish FourWay
+- Polish BossRoom
+
+#### What do you want to get done
+- Same + Juice
+#### whats in my way
+- nothing
+
+### Jason
+#### What did you get done
+- Fix Dragon
+- Fix Key Chest with Steven
+- Fix Enemy AI
+- Work Exit Actor
+- Edit Wiki
+- Spectate Work
+- Add wizard new Attack
+
+#### What do you want to get done
+- Exit
+- fix bugs
+- Help UI
+#### whats in my way
+- nothing
+
+### Emily
+#### What did you get done
+- Help Artist
+
+
+#### What do you want to get done
+- Help Artist
+#### whats in my way
+- nothing
+
+### Mark D.
+#### What did you get done
+- Trap Design
+
+#### What do you want to get done
+-finish Dome
+#### whats in my way
+- nothing
+
+
+
+### Katie
+#### What did you get done
+- Made chains
+- Dead Guys
+- Box
+
+#### What do you want to get done
+- finish Box
+- Art for Omar
+#### whats in my way
+- Emily
+
+### Ben
+#### What did you get done
+- Cage
+
+#### What do you want to get done
+- After
+#### whats in my way
+- nothing
+
+### Dylan
+#### What did you get done
+- finish Trap
+
+#### What do you want to get done
+- After
+#### whats in my way
+- nothing
+
+
+## **Developers**
 ## Monday October 4 2017
 
 ## **Developers**
