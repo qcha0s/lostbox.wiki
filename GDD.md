@@ -190,12 +190,12 @@ Not part of the generic monster group, spawned conservatively. Slime enemies wil
 * Speed : Slow
 * Melee punch attack
 
-~~## Mimic~~
+## ~~Mimic~~
 ~~A mimic looks like a treasure chest, but will attack the player if they try to open it.~~
-~~* Health : High~~
-~~* Damage : High~~
-~~* Speed : Moderate~~
-~~* Melee chomp attack~~
+* ~~Health : High~~
+* ~~Damage : High~~
+* ~~Speed : Moderate~~
+* ~~Melee chomp attack~~
 
 ## Dragon
 Dragons are considered boss monsters, they will have high damage close ranged attacks and moderate damage ranged attacks.
