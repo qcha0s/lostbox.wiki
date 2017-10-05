@@ -165,7 +165,7 @@ Plays activation sound, short timer before damage.
 Turn on a point light when flames start for ambiance.
 
 # Enemies
-There will be several dungeon monsters namely, skeletons, mummies, mimics, slimes and dragons.
+There will be several dungeon monsters namely, skeletons, mummies, ~~mimics,~~ slimes and dragons.
 
 ## Skeleton
 Skeletons will be a part of the generic monster group. They attack in big groups and are faster than the zombies. Versatile with their weaponry.
@@ -190,12 +190,12 @@ Not part of the generic monster group, spawned conservatively. Slime enemies wil
 * Speed : Slow
 * Melee punch attack
 
-## Mimic
+~~## Mimic
 A mimic looks like a treasure chest, but will attack the player if they try to open it. 
 * Health : High
 * Damage : High
 * Speed : Moderate
-* Melee chomp attack
+* Melee chomp attack~~
 
 ## Dragon
 Dragons are considered boss monsters, they will have high damage close ranged attacks and moderate damage ranged attacks.
