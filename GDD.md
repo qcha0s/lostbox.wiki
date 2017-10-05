@@ -79,7 +79,7 @@ _She’s everyone’s rival._
 * Hiding under her hood. 
 
 # Gameplay
-Basic game play requires you using the four heroes on your team to overcome the trials and reach the exit of the dungeon. Swing swords, shoot arrows, use magic and stab enemies **(weapons of choice?)** to kill and overcome hordes of enemies and bosses. Pick up keys to unlock doors, potions to heal up from mistakes and near death experiences, gold to buy **(PowerUps?)** health potions and even keys. Avoid and overcome traps and obstacles to reach the end of the level and get one step closer to the end of the dungeon and your hero license.
+Basic game play requires you using the four heroes on your team to overcome the trials and reach the exit of the dungeon. Swing swords, shoot arrows, use magic and stab enemies **(weapons of choice?)** to kill and overcome hordes of enemies and bosses. Pick up keys to unlock doors, potions to heal up from mistakes and near death experiences, ~~gold to buy **(PowerUps?)** health potions and even keys.~~ Avoid and overcome traps and obstacles to reach the end of the level and get one step closer to the end of the dungeon and your hero license.
 
 ## Controls
 _Press these and stuff should happen_
@@ -90,7 +90,7 @@ _Press these and stuff should happen_
 * Key-press 'S' - Move down (vertical axis -)
 * Key-press 'D' - Move right (Horizontal axis +)
 * Key-press 'A' - Move left (Horizontal axis -)
-* Key-press 'E' - Interact (Open doors/chests/shop etc, **Could just be a boolean that other objects check upon trigger**)
+* Key-press 'E' - Interact (Open doors/chests/~~shop~~ etc, **Could just be a boolean that other objects check upon trigger**)
 * Key-press 'P' - Open menu **Pause menu?** / Quit
 
 # Game World
