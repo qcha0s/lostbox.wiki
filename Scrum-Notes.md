@@ -1,4 +1,188 @@
 ## **Developers**
+
+## Friday October 6 2017 _Submission day_
+
+## **Developers**
+
+### Tin Lun 
+#### What did you get done
+- fixes in networking, client com
+#### What do you want to get done
+- keep fixing
+#### whats in my way
+- nothing
+### Tom
+#### What did you get done
+- fixing bugs in networking
+#### What do you want to get done
+- Boss room, AI and audio replication
+#### whats in my way
+- nothing
+### Maaz
+#### What did you get done
+- Replicate stuff
+#### What do you want to get done
+ - keep replicating
+- GDD
+#### whats in my way
+- nothing
+
+### Vraj
+#### What did you get done
+- GDD
+#### What do you want to get done
+ - Help
+#### whats in my way
+- nothing
+
+### Steven
+#### What did you get done
+- Dead animations
+#### What do you want to get done
+- Sound
+#### whats in my way
+- nothing
+
+### Carlo
+#### What did you get done
+- finalized potions
+#### What do you want to get done
+- looking for something to do
+#### whats in my way
+- nothing
+
+### Denmark
+#### What did you get done
+- Nothing/ sick
+#### What do you want to get done
+- Networking fixing
+#### whats in my way
+- nothing
+
+### Tony 
+#### What did you get done
+- learning git
+#### What do you want to get done
+- help around
+#### whats in my way
+
+### Tristan
+#### What did you get done
+- attenuation
+#### What do you want to get done
+- fix bugs with git
+- give Jason sounds
+#### whats in my way
+- nothing
+
+### Ted
+#### What did you get done
+- Editing sounds
+#### What do you want to get done
+- edit sounds
+#### whats in my way
+- nothing
+
+### Omar
+> Absent
+#### What did you get done
+#### What do you want to get done
+#### whats in my way
+
+### JP
+#### What did you get done
+- Volume effect other sounds
+#### What do you want to get done
+- Combine game instances
+#### whats in my way
+- nothing
+
+### Kevin
+#### What did you get done
+- Git Stuff
+- Merge 
+- Make Traps Work
+#### What do you want to get done
+- Fix Melee AI
+#### whats in my way
+- nothing
+
+### Brent
+#### What did you get done
+- Fiddling with traps, made traps give sounds and gave particle effects
+#### What do you want to get done
+- Fixing any bugs with traps
+#### whats in my way
+- nothing
+
+### Micheal H
+> Absent
+
+### Mike N.
+#### What did you get done
+- Polishing dust effect and put in proto, finished custom mouse cursor
+#### What do you want to get done
+- get work into proto
+#### whats in my way
+- nothing
+
+### Josh
+####What did you get done
+- Find fix for ranged AI, helped by Kevin
+####What do you want to get Done
+- Play test
+####What's getting in your way
+- Nothing
+
+### Isaac
+#### What did you get done
+- Fixed HUD/UI, button mappings
+#### What do you want to get done
+- Fix UI bugs
+#### whats in my way
+- nothing
+
+### Kevin
+#### What did you get done
+- Fixed HUD/UI, merged Base AI and base player fixes
+#### What do you want to get done
+- Fix bugs
+#### whats in my way
+- nothing
+
+### Jeff
+#### What did you get done
+- Finalized boss rooms, level progression
+#### What do you want to get done
+- Play test/ bug spotting
+#### whats in my way
+- nothing
+
+### Jason
+#### What did you get done
+- Merging and fixing bugs
+#### What do you want to get done
+- Fix bugs
+#### whats in my way
+- nothing
+
+### Emily
+> Absent
+
+### Mark D.
+> Absent
+
+### Katie
+> Absent
+
+- Emily
+### Absent
+
+### Dylan
+> Absent
+
+
+
 ## Monday October 5 2017
 
 ## **Developers**
