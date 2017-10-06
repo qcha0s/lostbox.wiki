@@ -118,7 +118,7 @@ Cut-scenes may be used at the following parts in the game to draw in player atte
 There will be three different types of potions
 * Health Potion - Heals 30% of HP
 * Speed Potion - Boosts speed by 10% for 10 seconds
-* Power Potion - Boosts damage by 20% for 10 seconds
+* Power Potion - Makes you invulnerable for 5 seconds
 
 ## Spawner
 The Spawner will be a versatile object, at some points it will be destructible, at other points not. It will provide a general stream of enemies to keep players busy, but can also be used to spawn huge mobs to attempt to overcome and challenge the players.
